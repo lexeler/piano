@@ -1,0 +1,196 @@
+{
+  "p1": [
+    {
+      "file": "/home/lexeler/piano/systems/p1_s01.png",
+      "y1": 161,
+      "y2": 288
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p1_s02.png",
+      "y1": 301,
+      "y2": 587
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p1_s03.png",
+      "y1": 758,
+      "y2": 1612
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p1_s04.png",
+      "y1": 1624,
+      "y2": 1900
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p1_s05.png",
+      "y1": 1937,
+      "y2": 2480
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p1_s06.png",
+      "y1": 2528,
+      "y2": 3090
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p1_s07.png",
+      "y1": 3102,
+      "y2": 3401
+    }
+  ],
+  "p2": [
+    {
+      "file": "/home/lexeler/piano/systems/p2_s01.png",
+      "y1": 210,
+      "y2": 1110
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p2_s02.png",
+      "y1": 1124,
+      "y2": 1391
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p2_s03.png",
+      "y1": 1416,
+      "y2": 1697
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p2_s04.png",
+      "y1": 1715,
+      "y2": 2569
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p2_s05.png",
+      "y1": 2581,
+      "y2": 3406
+    }
+  ],
+  "p3": [
+    {
+      "file": "/home/lexeler/piano/systems/p3_s01.png",
+      "y1": 208,
+      "y2": 1087
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p3_s02.png",
+      "y1": 1099,
+      "y2": 2208
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p3_s03.png",
+      "y1": 2223,
+      "y2": 3401
+    }
+  ],
+  "p4": [
+    {
+      "file": "/home/lexeler/piano/systems/p4_s01.png",
+      "y1": 198,
+      "y2": 882
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p4_s02.png",
+      "y1": 897,
+      "y2": 1410
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p4_s03.png",
+      "y1": 1551,
+      "y2": 1895
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p4_s04.png",
+      "y1": 1952,
+      "y2": 2230
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p4_s05.png",
+      "y1": 2250,
+      "y2": 2514
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p4_s06.png",
+      "y1": 2532,
+      "y2": 3406
+    }
+  ],
+  "p5": [
+    {
+      "file": "/home/lexeler/piano/systems/p5_s01.png",
+      "y1": 265,
+      "y2": 569
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p5_s02.png",
+      "y1": 617,
+      "y2": 727
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p5_s03.png",
+      "y1": 743,
+      "y2": 1001
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p5_s04.png",
+      "y1": 1070,
+      "y2": 1501
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p5_s05.png",
+      "y1": 1567,
+      "y2": 1820
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p5_s06.png",
+      "y1": 1866,
+      "y2": 2147
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p5_s07.png",
+      "y1": 2183,
+      "y2": 2457
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p5_s08.png",
+      "y1": 2486,
+      "y2": 2800
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p5_s09.png",
+      "y1": 2855,
+      "y2": 3405
+    }
+  ],
+  "p6": [
+    {
+      "file": "/home/lexeler/piano/systems/p6_s01.png",
+      "y1": 210,
+      "y2": 1766
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p6_s02.png",
+      "y1": 1783,
+      "y2": 2795
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p6_s03.png",
+      "y1": 2815,
+      "y2": 3406
+    }
+  ],
+  "p7": [
+    {
+      "file": "/home/lexeler/piano/systems/p7_s01.png",
+      "y1": 212,
+      "y2": 523
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p7_s02.png",
+      "y1": 534,
+      "y2": 1090
+    },
+    {
+      "file": "/home/lexeler/piano/systems/p7_s03.png",
+      "y1": 1108,
+      "y2": 3409
+    }
+  ]
+}

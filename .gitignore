@@ -1,0 +1,11 @@
+output/
+.venv/
+pages/
+*.pdf
+*.deb
+*.mp3
+*.wav
+*.mid
+__pycache__/
+.git/
+*.pyc

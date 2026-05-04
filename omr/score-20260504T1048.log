@@ -1,0 +1,1078 @@
+2026-05-04 10:48:35,336 INFO [score]                 Book.java:560  | 7 sheets in /home/lexeler/piano/score.pdf
+2026-05-04 10:48:35,503 INFO []                 Book.java:2565 | Stored /book.xml
+2026-05-04 10:48:35,503 INFO []                 Book.java:2525 | Book stored as /home/lexeler/piano/omr/score.omr
+2026-05-04 10:48:35,505 INFO []                 Book.java:1929 | Book reaching PAGE on sheets:[#1#2#3#4#5#6#7]
+2026-05-04 10:48:35,507 INFO [score#1]       StepMonitoring.java:98   | LOAD
+2026-05-04 10:48:35,899 INFO [score#1] FileSystemFontProvider.java:668  | 430 new font files found, font cache will be re-built
+2026-05-04 10:48:35,899 INFO [score#1] FileSystemFontProvider.java:370  | Building on-disk font cache, this may take a while
+2026-05-04 10:48:36,337 WARN [score#1] FileSystemFontProvider.java:811  | Could not load font file '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf': 'loca' table is mandatory
+2026-05-04 10:48:36,407 INFO [score#1] FileSystemFontProvider.java:373  | Finished building on-disk font cache, found 456 fonts
+2026-05-04 10:48:36,419 WARN [score#1]       PDTrueTypeFont.java:145  | Using fallback font LiberationSerif-Italic for TimesNewRomanPS-ItalicMT
+2026-05-04 10:48:36,483 INFO [score#1]            SheetStub.java:1278 | Loaded image #1 2480x3508 from /home/lexeler/piano/score.pdf
+2026-05-04 10:48:36,487 INFO [score#1]       StepMonitoring.java:98   | BINARY
+2026-05-04 10:48:37,216 INFO [score#1]       StepMonitoring.java:98   | SCALE
+2026-05-04 10:48:37,265 INFO [score#1]         ScaleBuilder.java:255  | Beam  guessed height: 13 -- mid of [6..20]
+2026-05-04 10:48:37,266 INFO [score#1]         ScaleBuilder.java:271  | Beam measured height: 14 -- 0.57 of [6..20] range at 162% of needed quorum
+2026-05-04 10:48:37,267 INFO [score#1]         ScaleBuilder.java:401  | Normalized black jitter: 9.52 %
+2026-05-04 10:48:37,268 INFO [score#1]            ScaleStep.java:65   | Scale{ interline(20,21,21) line(1,2,3) beam(14)}
+2026-05-04 10:48:37,269 INFO [score#1]       StepMonitoring.java:98   | GRID
+2026-05-04 10:48:37,898 INFO [score#1]       LinesRetriever.java:1500 | Global slope: 0.00000
+2026-05-04 10:48:37,960 INFO [score#1]    ClustersRetriever.java:326  | Retrieved raw line clusters: 9 of sizes [5] with interline(20,21,21)
+2026-05-04 10:48:38,250 INFO [score#1]            PeakGraph.java:310  | Systems: #1[1] #2[2] #3[3] #4[4] #5[5] #6[6] #7[7] #8[8] #9[9]
+2026-05-04 10:48:38,807 INFO [score#1]        SystemManager.java:779  | 1 part along 9 systems
+2026-05-04 10:48:38,808 INFO [score#1]                 Book.java:543  | Created scores: [{Score 1}]
+2026-05-04 10:48:38,809 INFO [score#1]       StepMonitoring.java:98   | HEADERS
+2026-05-04 10:48:40,182 INFO [score#1]       StepMonitoring.java:98   | STEM_SEEDS
+2026-05-04 10:48:40,269 INFO [score#1]        StemSeedsStep.java:86   | stem(2 max:3)
+2026-05-04 10:48:40,355 INFO [score#1]       StepMonitoring.java:98   | BEAMS
+2026-05-04 10:48:47,335 INFO [score#1]       StepMonitoring.java:98   | LEDGERS
+2026-05-04 10:48:47,968 INFO [score#1]       StepMonitoring.java:98   | HEADS
+2026-05-04 10:48:55,968 INFO [score#1]        HeadSeedTally.java:235  | Scale information: HeadSeeds{NOTEHEAD_BLACK[R:-0.4]}
+2026-05-04 10:48:55,969 INFO [score#1]       StepMonitoring.java:98   | STEMS
+2026-05-04 10:48:56,491 INFO [score#1]       StepMonitoring.java:98   | REDUCTION
+2026-05-04 10:48:56,580 INFO [score#1]        ReductionStep.java:105  | Stems free length median value: 73 pixels, 3.5 interlines
+2026-05-04 10:48:56,587 INFO [score#1]       StepMonitoring.java:98   | CUE_BEAMS
+2026-05-04 10:48:56,589 INFO [score#1]         CueBeamsStep.java:81   | Step CUE_BEAMS is skipped because small heads switch is off
+2026-05-04 10:48:56,590 INFO [score#1]       StepMonitoring.java:98   | TEXTS
+2026-05-04 10:48:56,873 WARN [score#1]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:48:56,874 INFO [score#1]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:48:56,890 INFO [score#1]       StepMonitoring.java:98   | MEASURES
+2026-05-04 10:48:56,910 INFO [score#1]                 Page.java:307  | 31 raw measures: [5 in system#1, 4 in system#2, 4 in system#3, 3 in system#4, 3 in system#5, 3 in system#6, 3 in system#7, 3 in system#8, 3 in system#9]
+2026-05-04 10:48:56,911 INFO [score#1]       StepMonitoring.java:98   | CHORDS
+2026-05-04 10:48:56,944 INFO [score#1]       StepMonitoring.java:98   | CURVES
+2026-05-04 10:48:58,781 INFO [score#1]         SlursBuilder.java:240  | Slurs: 32
+2026-05-04 10:48:58,885 INFO [score#1]      SegmentsBuilder.java:155  | Segments: 37
+2026-05-04 10:48:58,911 WARN [score#1]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:48:58,912 INFO [score#1]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:48:58,913 INFO [score#1]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=963,y=773,width=49,height=67]
+2026-05-04 10:48:58,924 WARN [score#1]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:48:58,924 INFO [score#1]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:48:58,925 INFO [score#1]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1523,y=773,width=49,height=67]
+2026-05-04 10:48:58,931 WARN [score#1]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:48:58,931 INFO [score#1]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:48:58,932 INFO [score#1]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=332,y=1604,width=49,height=67]
+2026-05-04 10:48:58,938 WARN [score#1]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:48:58,938 INFO [score#1]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:48:58,938 INFO [score#1]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=332,y=2158,width=49,height=67]
+2026-05-04 10:48:58,945 WARN [score#1]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:48:58,945 INFO [score#1]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:48:58,945 INFO [score#1]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=332,y=2765,width=49,height=67]
+2026-05-04 10:48:58,946 INFO [score#1]       StepMonitoring.java:98   | SYMBOLS
+2026-05-04 10:49:02,497 INFO [score#1]       StepMonitoring.java:98   | LINKS
+2026-05-04 10:49:02,501 INFO [score#1]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#4466{(0.276) staff:1 OTTAVA ALTA} at java.awt.Point[x=298,y=494]
+2026-05-04 10:49:02,503 INFO [score#1]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#4473{(0.754) staff:1 OTTAVA BASSA} at java.awt.Point[x=256,y=1084]
+2026-05-04 10:49:02,504 INFO [score#1]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#4668{(0.137) staff:1 OTTAVA ALTA} at java.awt.Point[x=2287,y=437]
+2026-05-04 10:49:02,521 INFO [score#1]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#4715{(0.754) staff:2 OTTAVA ALTA} at java.awt.Point[x=256,y=1084]
+2026-05-04 10:49:02,532 INFO [score#1]             KeyInter.java:1322 | Key built KeyInter#5850{(0.215) staff:3 KEY_FLAT_1 pitch:0.1 fifths:-1}
+2026-05-04 10:49:02,559 INFO [score#1]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5499{(0.392) staff:7 OTTAVA BASSA} at java.awt.Point[x=256,y=2820]
+2026-05-04 10:49:02,559 INFO [score#1]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5556{(0.134) staff:7 QUINDICESIMA ALTA} at java.awt.Point[x=1777,y=2450]
+2026-05-04 10:49:02,563 INFO [score#1]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5577{(0.392) staff:8 OTTAVA ALTA} at java.awt.Point[x=256,y=2820]
+2026-05-04 10:49:02,573 INFO [score#1]       StepMonitoring.java:98   | RHYTHMS
+2026-05-04 10:49:02,613 INFO [score#1]        MeasureRhythm.java:1044 | Measure{#14} No timeOffset for HeadChordInter#2993{(0.947/0.947) staff:4 slot#5 dur:1/4}
+2026-05-04 10:49:02,614 INFO [score#1]          StackRhythm.java:224  | S4 MeasureStack#14 no correct rhythm
+2026-05-04 10:49:02,623 INFO [score#1]        MeasureRhythm.java:1044 | Measure{#21} No timeOffset for HeadChordInter#3021{(0.946/0.946) staff:6 slot#5 dur:1/4}
+2026-05-04 10:49:02,623 INFO [score#1]          StackRhythm.java:224  | S6 MeasureStack#21 no correct rhythm
+2026-05-04 10:49:02,626 INFO [score#1]        MeasureRhythm.java:1044 | Measure{#22} No timeOffset for HeadChordInter#3028{(0.927/0.927) staff:6 slot#7 dur:1/4}
+2026-05-04 10:49:02,626 INFO [score#1]   AbstractChordInter.java:627  | Measure{#22} No timeOffset for HeadChordInter#3028{(0.927/0.927) staff:6 slot#7 dur:1/4}
+2026-05-04 10:49:02,626 INFO [score#1]   AbstractChordInter.java:627  | Measure{#22} No timeOffset for RestChordInter#5497{(0.525/0.525) staff:6 slot#8 dur:1/8}
+2026-05-04 10:49:02,627 INFO [score#1]          StackRhythm.java:224  | S6 MeasureStack#22 no correct rhythm
+2026-05-04 10:49:02,629 INFO [score#1]        MeasureRhythm.java:1044 | Measure{#23} No timeOffset for HeadChordInter#3035{(0.931/0.931) staff:7 slot#6 dur:1/4}
+2026-05-04 10:49:02,629 INFO [score#1]   AbstractChordInter.java:627  | Measure{#23} No timeOffset for HeadChordInter#3035{(0.931/0.931) staff:7 slot#6 dur:1/4}
+2026-05-04 10:49:02,629 INFO [score#1]   AbstractChordInter.java:627  | Measure{#23} No timeOffset for HeadChordInter#3036{(0.928/0.928) staff:7 slot#7 dur:1/4}
+2026-05-04 10:49:02,630 INFO [score#1]          StackRhythm.java:224  | S7 MeasureStack#23 no correct rhythm
+2026-05-04 10:49:02,633 INFO [score#1]        MeasureRhythm.java:1044 | Measure{#26} No timeOffset for HeadChordInter#3048{(0.948/0.948) staff:8 slot#6 dur:1/4}
+2026-05-04 10:49:02,633 INFO [score#1]   AbstractChordInter.java:627  | Measure{#26} No timeOffset for HeadChordInter#3048{(0.948/0.948) staff:8 slot#6 dur:1/4}
+2026-05-04 10:49:02,633 INFO [score#1]   AbstractChordInter.java:627  | Measure{#26} No timeOffset for HeadChordInter#3049{(0.934/0.934) staff:8 slot#7 dur:1/4}
+2026-05-04 10:49:02,634 INFO [score#1]          StackRhythm.java:224  | S8 MeasureStack#26 no correct rhythm
+2026-05-04 10:49:02,637 INFO [score#1]       StepMonitoring.java:98   | PAGE
+2026-05-04 10:49:02,639 INFO [score#1]       SheetReduction.java:154  | Gutter. Different glyphs 3/4 SlurInter#3552{(0.172/0.635) SLUR_BELOW} vs DynamicsInter#5214{(0.617/0.843) DYNAMICS_PP}
+2026-05-04 10:49:02,639 INFO [score#1]       SheetReduction.java:154  | Gutter. Different glyphs 4/5 OrnamentInter#5172{(0.579/0.616) TURN} vs DynamicsInter#5268{(0.254/0.530) DYNAMICS_P}
+2026-05-04 10:49:02,640 INFO [score#1]       SheetReduction.java:154  | Gutter. Different glyphs 7/8 ArticulationInter#5538{(0.775/0.877) STACCATO} vs DynamicsInter#5686{(0.340/0.636) DYNAMICS_P}
+2026-05-04 10:49:02,648 INFO [score#1]                 Book.java:2584 | Book{score} storing
+2026-05-04 10:49:02,726 INFO [score#1]                 Book.java:2565 | Stored /book.xml
+2026-05-04 10:49:02,896 INFO [score#1]           DataHolder.java:348  | Stored /sheet#1/BINARY.png
+2026-05-04 10:49:03,864 INFO [score#1]                Sheet.java:1583 | Stored /sheet#1/sheet#1.xml
+2026-05-04 10:49:03,865 INFO [score#1]                 Book.java:2525 | Book stored as /home/lexeler/piano/omr/score.omr
+2026-05-04 10:49:03,869 INFO [score#1]            SheetStub.java:1655 | Sheet#1 disposed
+2026-05-04 10:49:03,960 INFO [score#1]                 Book.java:2050 | End of Stub#1
+2026-05-04 10:49:03,961 INFO [score#2]       StepMonitoring.java:98   | LOAD
+2026-05-04 10:49:03,981 WARN [score#2]       PDTrueTypeFont.java:145  | Using fallback font LiberationSerif-Italic for TimesNewRomanPS-ItalicMT
+2026-05-04 10:49:04,087 INFO [score#2]            SheetStub.java:1278 | Loaded image #2 2480x3508 from /home/lexeler/piano/score.pdf
+2026-05-04 10:49:04,089 INFO [score#2]       StepMonitoring.java:98   | BINARY
+2026-05-04 10:49:04,958 INFO [score#2]       StepMonitoring.java:98   | SCALE
+2026-05-04 10:49:05,026 INFO [score#2]         ScaleBuilder.java:255  | Beam  guessed height: 13 -- mid of [6..20]
+2026-05-04 10:49:05,027 INFO [score#2]         ScaleBuilder.java:271  | Beam measured height:  7 -- 0.07 of [6..20] range at 133% of needed quorum
+2026-05-04 10:49:05,027 INFO [score#2]         ScaleBuilder.java:401  | Normalized black jitter: 9.52 %
+2026-05-04 10:49:05,027 INFO [score#2]            ScaleStep.java:65   | Scale{ interline(20,21,21) line(1,2,3) beam(7)}
+2026-05-04 10:49:05,028 INFO [score#2]       StepMonitoring.java:98   | GRID
+2026-05-04 10:49:05,492 INFO [score#2]       LinesRetriever.java:1500 | Global slope: 0.00000
+2026-05-04 10:49:05,524 INFO [score#2]    ClustersRetriever.java:326  | Retrieved raw line clusters: 11 of sizes [5] with interline(20,21,21)
+2026-05-04 10:49:06,032 INFO [score#2]            PeakGraph.java:310  | Systems: #1[1] #2[2] #3[3] #4[4] #5[5] #6[6] #7[7] #8[8] #9[9] #10[10] #11[11]
+2026-05-04 10:49:06,542 INFO [score#2]        SystemManager.java:779  | 1 part along 11 systems
+2026-05-04 10:49:06,543 INFO [score#2]       StepMonitoring.java:98   | HEADERS
+2026-05-04 10:49:07,015 INFO [score#2]       StepMonitoring.java:98   | STEM_SEEDS
+2026-05-04 10:49:07,071 INFO [score#2]        StemSeedsStep.java:86   | stem(2 max:3)
+2026-05-04 10:49:07,104 INFO [score#2]       StepMonitoring.java:98   | BEAMS
+2026-05-04 10:49:09,547 INFO [score#2]       StepMonitoring.java:98   | LEDGERS
+2026-05-04 10:49:10,140 INFO [score#2]       StepMonitoring.java:98   | HEADS
+2026-05-04 10:49:19,742 INFO [score#2]        HeadSeedTally.java:235  | Scale information: HeadSeeds{NOTEHEAD_BLACK[L:-0.4,R:-0.4]}
+2026-05-04 10:49:19,742 INFO [score#2]       StepMonitoring.java:98   | STEMS
+2026-05-04 10:49:20,085 INFO [score#2]       StepMonitoring.java:98   | REDUCTION
+2026-05-04 10:49:20,115 INFO [score#2]        ReductionStep.java:105  | Stems free length median value: 73 pixels, 3.5 interlines
+2026-05-04 10:49:20,119 INFO [score#2]       StepMonitoring.java:98   | CUE_BEAMS
+2026-05-04 10:49:20,119 INFO [score#2]         CueBeamsStep.java:81   | Step CUE_BEAMS is skipped because small heads switch is off
+2026-05-04 10:49:20,119 INFO [score#2]       StepMonitoring.java:98   | TEXTS
+2026-05-04 10:49:20,225 WARN [score#2]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:20,226 INFO [score#2]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:20,227 INFO [score#2]       StepMonitoring.java:98   | MEASURES
+2026-05-04 10:49:20,229 INFO [score#2]                 Page.java:307  | 37 raw measures: [3 in system#1, 3 in system#2, 3 in system#3, 3 in system#4, 4 in system#5, 3 in system#6, 3 in system#7, 4 in system#8, 4 in system#9, 4 in system#10, 3 in system#11]
+2026-05-04 10:49:20,229 INFO [score#2]       StepMonitoring.java:98   | CHORDS
+2026-05-04 10:49:20,234 INFO [score#2]       StepMonitoring.java:98   | CURVES
+2026-05-04 10:49:21,519 INFO [score#2]         SlursBuilder.java:240  | Slurs: 41
+2026-05-04 10:49:21,539 INFO [score#2]      SegmentsBuilder.java:155  | Segments: 63
+2026-05-04 10:49:21,547 WARN [score#2]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:21,547 INFO [score#2]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:21,547 INFO [score#2]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=332,y=225,width=49,height=67]
+2026-05-04 10:49:21,553 WARN [score#2]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:21,553 INFO [score#2]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:21,553 INFO [score#2]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=332,y=816,width=49,height=66]
+2026-05-04 10:49:21,559 WARN [score#2]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:21,559 INFO [score#2]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:21,559 INFO [score#2]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1510,y=1399,width=49,height=66]
+2026-05-04 10:49:21,564 WARN [score#2]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:21,564 INFO [score#2]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:21,565 INFO [score#2]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=332,y=1698,width=49,height=67]
+2026-05-04 10:49:21,570 WARN [score#2]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:21,570 INFO [score#2]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:21,570 INFO [score#2]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=317,y=2275,width=79,height=67]
+2026-05-04 10:49:21,576 WARN [score#2]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:21,576 INFO [score#2]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:21,576 INFO [score#2]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1047,y=2275,width=79,height=67]
+2026-05-04 10:49:21,582 WARN [score#2]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:21,582 INFO [score#2]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:21,582 INFO [score#2]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=317,y=2836,width=79,height=67]
+2026-05-04 10:49:21,588 WARN [score#2]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:21,588 INFO [score#2]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:21,588 INFO [score#2]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=760,y=2836,width=79,height=67]
+2026-05-04 10:49:21,588 INFO [score#2]       StepMonitoring.java:98   | SYMBOLS
+2026-05-04 10:49:24,184 INFO [score#2]       StepMonitoring.java:98   | LINKS
+2026-05-04 10:49:24,191 INFO [score#2]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#7456{(0.592) staff:2 OTTAVA BASSA} at java.awt.Point[x=233,y=865]
+2026-05-04 10:49:24,197 INFO [score#2]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#7622{(0.592) staff:3 OTTAVA ALTA} at java.awt.Point[x=233,y=865]
+2026-05-04 10:49:24,200 INFO [score#2]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#7693{(0.740) staff:4 OTTAVA BASSA} at java.awt.Point[x=233,y=1448]
+2026-05-04 10:49:24,201 INFO [score#2]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#7708{(0.340) staff:4 QUINDICESIMA ALTA} at java.awt.Point[x=748,y=1076]
+2026-05-04 10:49:24,201 INFO [score#2]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#7742{(0.217) staff:4 OTTAVA BASSA} at java.awt.Point[x=1534,y=1434]
+2026-05-04 10:49:24,204 INFO [score#2]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#7763{(0.740) staff:5 OTTAVA ALTA} at java.awt.Point[x=233,y=1448]
+2026-05-04 10:49:24,209 INFO [score#2]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#7878{(0.277) staff:6 VENTIDUESIMA ALTA} at java.awt.Point[x=458,y=1669]
+2026-05-04 10:49:24,215 INFO [score#2]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#8008{(0.754) staff:7 OTTAVA BASSA} at java.awt.Point[x=256,y=2325]
+2026-05-04 10:49:24,227 INFO [score#2]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#8445{(0.754) staff:8 OTTAVA ALTA} at java.awt.Point[x=256,y=2325]
+2026-05-04 10:49:24,228 INFO [score#2]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#8450{(0.278) staff:8 OTTAVA ALTA} at java.awt.Point[x=370,y=2311]
+2026-05-04 10:49:24,231 INFO [score#2]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#8551{(0.774) staff:9 OTTAVA BASSA} at java.awt.Point[x=279,y=2886]
+2026-05-04 10:49:24,236 INFO [score#2]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#8712{(0.774) staff:10 OTTAVA ALTA} at java.awt.Point[x=279,y=2886]
+2026-05-04 10:49:24,245 INFO [score#2]       StepMonitoring.java:98   | RHYTHMS
+2026-05-04 10:49:24,245 INFO [score#2]           PageRhythm.java:199  | {Page#2.1} Time value reused from sheet#1
+2026-05-04 10:49:24,253 INFO [score#2]        MeasureRhythm.java:1044 | Measure{#7} No timeOffset for HeadChordInter#5223{(0.945/0.945) staff:3 slot#6 dur:1/4}
+2026-05-04 10:49:24,253 INFO [score#2]                Voice.java:257  | Measure{#7} Voice{#1 excess:1/8} too long
+2026-05-04 10:49:24,253 INFO [score#2]          StackRhythm.java:224  | S3 MeasureStack#7 no correct rhythm
+2026-05-04 10:49:24,255 INFO [score#2]        MeasureRhythm.java:1044 | Measure{#10} No timeOffset for HeadChordInter#5233{(0.914/0.914) staff:4 slot#5 dur:1/8}
+2026-05-04 10:49:24,256 INFO [score#2]                Voice.java:257  | Measure{#10} Voice{#1 excess:1/8} too long
+2026-05-04 10:49:24,256 INFO [score#2]          StackRhythm.java:224  | S4 MeasureStack#10 no correct rhythm
+2026-05-04 10:49:24,258 INFO [score#2]        MeasureRhythm.java:1044 | Measure{#13} No timeOffset for HeadChordInter#5246{(0.794/0.794) staff:5 slot#5 dur:1/2}
+2026-05-04 10:49:24,258 INFO [score#2]          StackRhythm.java:224  | S5 MeasureStack#13 no correct rhythm
+2026-05-04 10:49:24,259 INFO [score#2]                Voice.java:257  | Measure{#14} Voice{#1 excess:1/4} too long
+2026-05-04 10:49:24,259 INFO [score#2]          StackRhythm.java:224  | S5 MeasureStack#14 no correct rhythm
+2026-05-04 10:49:24,262 INFO [score#2]        MeasureRhythm.java:1044 | Measure{#19} No timeOffset for HeadChordInter#5264{(0.944/0.944) staff:6 slot#6 dur:1/4}
+2026-05-04 10:49:24,262 INFO [score#2]          StackRhythm.java:224  | S6 MeasureStack#19 no correct rhythm
+2026-05-04 10:49:24,263 INFO [score#2]        MeasureRhythm.java:1044 | Measure{#20} No timeOffset for HeadChordInter#5270{(0.914/0.914) staff:7 slot#7 dur:1/4}
+2026-05-04 10:49:24,264 INFO [score#2]   AbstractChordInter.java:627  | Measure{#20} No timeOffset for HeadChordInter#5270{(0.914/0.914) staff:7 slot#7 dur:1/4}
+2026-05-04 10:49:24,264 INFO [score#2]          StackRhythm.java:224  | S7 MeasureStack#20 no correct rhythm
+2026-05-04 10:49:24,265 INFO [score#2]        MeasureRhythm.java:1044 | Measure{#21} No timeOffset for HeadChordInter#5278{(0.945/0.945) staff:7 slot#8 dur:1/8}
+2026-05-04 10:49:24,266 INFO [score#2]                Voice.java:257  | Measure{#21} Voice{#1 excess:1/8} too long
+2026-05-04 10:49:24,266 INFO [score#2]          StackRhythm.java:224  | S7 MeasureStack#21 no correct rhythm
+2026-05-04 10:49:24,267 INFO [score#2]        MeasureRhythm.java:1044 | Measure{#22} No timeOffset for HeadChordInter#5283{(0.946/0.946) staff:7 slot#7 dur:1/4}
+2026-05-04 10:49:24,267 INFO [score#2]                Voice.java:257  | Measure{#22} Voice{#1 excess:1/8} too long
+2026-05-04 10:49:24,267 INFO [score#2]          StackRhythm.java:224  | S7 MeasureStack#22 no correct rhythm
+2026-05-04 10:49:24,270 INFO [score#2]        MeasureRhythm.java:1044 | Measure{#27} No timeOffset for HeadChordInter#5297{(0.933/0.933) staff:9 slot#6 dur:1/4}
+2026-05-04 10:49:24,270 INFO [score#2]          StackRhythm.java:224  | S9 MeasureStack#27 no correct rhythm
+2026-05-04 10:49:24,277 INFO [score#2]       StepMonitoring.java:98   | PAGE
+2026-05-04 10:49:24,279 INFO [score#2]       SheetReduction.java:154  | Gutter. Different glyphs 6/7 OrnamentInter#7907{(0.654/0.689) TR} vs DynamicsInter#8143{(0.356/0.647) DYNAMICS_PP}
+2026-05-04 10:49:24,282 INFO [score#2]                Voice.java:257  | Measure{#7} Voice{#1 excess:1/8} too long
+2026-05-04 10:49:24,282 INFO [score#2]                Voice.java:257  | Measure{#10} Voice{#1 excess:1/8} too long
+2026-05-04 10:49:24,282 INFO [score#2]                Voice.java:257  | Measure{#14} Voice{#2 excess:1/4} too long
+2026-05-04 10:49:24,282 INFO [score#2]                Voice.java:257  | Measure{#21} Voice{#1 excess:1/8} too long
+2026-05-04 10:49:24,283 INFO [score#2]                Voice.java:257  | Measure{#22} Voice{#1 excess:1/8} too long
+2026-05-04 10:49:24,284 INFO [score#2]                 Book.java:2584 | Book{score} storing
+2026-05-04 10:49:24,376 INFO [score#2]                 Book.java:2565 | Stored /book.xml
+2026-05-04 10:49:24,496 INFO [score#2]           DataHolder.java:348  | Stored /sheet#2/BINARY.png
+2026-05-04 10:49:25,176 INFO [score#2]                Sheet.java:1583 | Stored /sheet#2/sheet#2.xml
+2026-05-04 10:49:25,176 INFO [score#2]                 Book.java:2525 | Book stored as /home/lexeler/piano/omr/score.omr
+2026-05-04 10:49:25,178 INFO [score#2]            SheetStub.java:1655 | Sheet#2 disposed
+2026-05-04 10:49:25,220 INFO [score#2]                 Book.java:2050 | End of Stub#2
+2026-05-04 10:49:25,221 INFO [score#3]       StepMonitoring.java:98   | LOAD
+2026-05-04 10:49:25,236 WARN [score#3]       PDTrueTypeFont.java:145  | Using fallback font LiberationSerif-Italic for TimesNewRomanPS-ItalicMT
+2026-05-04 10:49:25,280 INFO [score#3]            SheetStub.java:1278 | Loaded image #3 2480x3508 from /home/lexeler/piano/score.pdf
+2026-05-04 10:49:25,280 INFO [score#3]       StepMonitoring.java:98   | BINARY
+2026-05-04 10:49:25,848 INFO [score#3]       StepMonitoring.java:98   | SCALE
+2026-05-04 10:49:25,851 INFO [score#3]         ScaleBuilder.java:255  | Beam  guessed height: 13 -- mid of [6..20]
+2026-05-04 10:49:25,852 INFO [score#3]         ScaleBuilder.java:271  | Beam measured height:  7 -- 0.07 of [6..20] range at 122% of needed quorum
+2026-05-04 10:49:25,852 INFO [score#3]         ScaleBuilder.java:401  | Normalized black jitter: 9.52 %
+2026-05-04 10:49:25,852 INFO [score#3]            ScaleStep.java:65   | Scale{ interline(20,21,21) line(1,2,3) beam(7)}
+2026-05-04 10:49:25,852 INFO [score#3]       StepMonitoring.java:98   | GRID
+2026-05-04 10:49:26,064 INFO [score#3]       LinesRetriever.java:1500 | Global slope: 0.00000
+2026-05-04 10:49:26,095 INFO [score#3]    ClustersRetriever.java:326  | Retrieved raw line clusters: 10 of sizes [5] with interline(20,21,21)
+2026-05-04 10:49:26,216 INFO [score#3]            PeakGraph.java:310  | Systems: #1[1] #2[2] #3[3] #4[4] #5[5] #6[6] #7[7] #8[8] #9[9] #10[10]
+2026-05-04 10:49:26,530 INFO [score#3]        SystemManager.java:779  | 1 part along 10 systems
+2026-05-04 10:49:26,530 INFO [score#3]       StepMonitoring.java:98   | HEADERS
+2026-05-04 10:49:27,476 INFO [score#3]       StepMonitoring.java:98   | STEM_SEEDS
+2026-05-04 10:49:27,563 INFO [score#3]        StemSeedsStep.java:86   | stem(2 max:3)
+2026-05-04 10:49:27,583 INFO [score#3]       StepMonitoring.java:98   | BEAMS
+2026-05-04 10:49:32,577 INFO [score#3]       StepMonitoring.java:98   | LEDGERS
+2026-05-04 10:49:33,287 INFO [score#3]       StepMonitoring.java:98   | HEADS
+2026-05-04 10:49:44,699 INFO [score#3]        HeadSeedTally.java:235  | Scale information: HeadSeeds{NOTEHEAD_BLACK[L:-0.2,R:-0.5]}
+2026-05-04 10:49:44,700 INFO [score#3]       StepMonitoring.java:98   | STEMS
+2026-05-04 10:49:45,018 INFO [score#3]       StepMonitoring.java:98   | REDUCTION
+2026-05-04 10:49:45,042 INFO [score#3]        ReductionStep.java:105  | Stems free length median value: 73 pixels, 3.5 interlines
+2026-05-04 10:49:45,044 INFO [score#3]       StepMonitoring.java:98   | CUE_BEAMS
+2026-05-04 10:49:45,045 INFO [score#3]         CueBeamsStep.java:81   | Step CUE_BEAMS is skipped because small heads switch is off
+2026-05-04 10:49:45,045 INFO [score#3]       StepMonitoring.java:98   | TEXTS
+2026-05-04 10:49:45,144 WARN [score#3]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:45,144 INFO [score#3]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:45,146 INFO [score#3]       StepMonitoring.java:98   | MEASURES
+2026-05-04 10:49:45,148 INFO [score#3]                 Page.java:307  | 33 raw measures: [3 in system#1, 4 in system#2, 3 in system#3, 3 in system#4, 3 in system#5, 3 in system#6, 4 in system#7, 3 in system#8, 4 in system#9, 3 in system#10]
+2026-05-04 10:49:45,148 INFO [score#3]       StepMonitoring.java:98   | CHORDS
+2026-05-04 10:49:45,151 INFO [score#3]       StepMonitoring.java:98   | CURVES
+2026-05-04 10:49:46,175 INFO [score#3]         SlursBuilder.java:240  | Slurs: 41
+2026-05-04 10:49:46,449 INFO [score#3]      SegmentsBuilder.java:155  | Segments: 58
+2026-05-04 10:49:46,480 WARN [score#3]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:46,481 INFO [score#3]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:46,481 INFO [score#3]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=317,y=225,width=79,height=67]
+2026-05-04 10:49:46,486 WARN [score#3]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:46,486 INFO [score#3]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:46,486 INFO [score#3]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=959,y=534,width=80,height=67]
+2026-05-04 10:49:46,490 WARN [score#3]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:46,491 INFO [score#3]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:46,491 INFO [score#3]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=950,y=820,width=80,height=67]
+2026-05-04 10:49:46,495 WARN [score#3]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:46,495 INFO [score#3]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:46,496 INFO [score#3]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1673,y=1393,width=79,height=67]
+2026-05-04 10:49:46,500 WARN [score#3]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:46,500 INFO [score#3]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:46,500 INFO [score#3]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=317,y=2511,width=79,height=67]
+2026-05-04 10:49:46,505 WARN [score#3]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:46,505 INFO [score#3]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:46,505 INFO [score#3]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=317,y=2817,width=79,height=67]
+2026-05-04 10:49:46,509 WARN [score#3]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:49:46,510 INFO [score#3]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:49:46,510 INFO [score#3]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1062,y=2817,width=79,height=67]
+2026-05-04 10:49:46,510 INFO [score#3]       StepMonitoring.java:98   | SYMBOLS
+2026-05-04 10:49:49,349 INFO [score#3]       StepMonitoring.java:98   | LINKS
+2026-05-04 10:49:49,367 INFO [score#3]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#7246{(0.786) staff:6 OTTAVA BASSA} at java.awt.Point[x=279,y=2252]
+2026-05-04 10:49:49,372 INFO [score#3]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#7291{(0.786) staff:7 OTTAVA ALTA} at java.awt.Point[x=279,y=2252]
+2026-05-04 10:49:49,373 INFO [score#3]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#7348{(0.162) staff:7 VENTIDUESIMA BASSA} at java.awt.Point[x=1574,y=2475]
+2026-05-04 10:49:49,385 INFO [score#3]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#7548{(0.298) staff:9 QUINDICESIMA BASSA} at java.awt.Point[x=245,y=3140]
+2026-05-04 10:49:49,389 INFO [score#3]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#7695{(0.298) staff:10 QUINDICESIMA ALTA} at java.awt.Point[x=245,y=3140]
+2026-05-04 10:49:49,396 INFO [score#3]       StepMonitoring.java:98   | RHYTHMS
+2026-05-04 10:49:49,397 INFO [score#3]           PageRhythm.java:199  | {Page#3.1} Time value reused from sheet#1
+2026-05-04 10:49:49,405 INFO [score#3]        MeasureRhythm.java:1044 | Measure{#13} No timeOffset for HeadChordInter#4412{(0.940/0.940) staff:4 slot#6 dur:1/4}
+2026-05-04 10:49:49,405 INFO [score#3]   AbstractChordInter.java:627  | Measure{#13} No timeOffset for HeadChordInter#4412{(0.940/0.940) staff:4 slot#6 dur:1/4}
+2026-05-04 10:49:49,406 INFO [score#3]   AbstractChordInter.java:627  | Measure{#13} No timeOffset for HeadChordInter#4413{(0.926/0.926) staff:4 slot#7 dur:1/4}
+2026-05-04 10:49:49,406 INFO [score#3]                Voice.java:257  | Measure{#13} Voice{#2 excess:1/8} too long
+2026-05-04 10:49:49,406 INFO [score#3]          StackRhythm.java:224  | S4 MeasureStack#13 no correct rhythm
+2026-05-04 10:49:49,407 INFO [score#3]        MeasureRhythm.java:1044 | Measure{#15} No timeOffset for HeadChordInter#4420{(0.928/0.928) staff:5 slot#5 dur:1/4}
+2026-05-04 10:49:49,407 INFO [score#3]   AbstractChordInter.java:627  | Measure{#15} No timeOffset for HeadChordInter#4420{(0.928/0.928) staff:5 slot#5 dur:1/4}
+2026-05-04 10:49:49,407 INFO [score#3]   AbstractChordInter.java:627  | Measure{#15} No timeOffset for HeadChordInter#4421{(0.918/0.918) staff:5 slot#6 dur:1/4}
+2026-05-04 10:49:49,408 INFO [score#3]          StackRhythm.java:224  | S5 MeasureStack#15 no correct rhythm
+2026-05-04 10:49:49,408 INFO [score#3]                Voice.java:257  | Measure{#16} Voice{#1 excess:1/8} too long
+2026-05-04 10:49:49,408 INFO [score#3]          StackRhythm.java:224  | S5 MeasureStack#16 no correct rhythm
+2026-05-04 10:49:49,413 INFO [score#3]        MeasureRhythm.java:1044 | Measure{#25} No timeOffset for HeadChordInter#4455{(0.922/0.922) staff:8 slot#5 dur:3/8}
+2026-05-04 10:49:49,413 INFO [score#3]   AbstractChordInter.java:627  | Measure{#25} No timeOffset for HeadChordInter#4455{(0.922/0.922) staff:8 slot#5 dur:3/8}
+2026-05-04 10:49:49,414 INFO [score#3]          StackRhythm.java:224  | S8 MeasureStack#25 no correct rhythm
+2026-05-04 10:49:49,414 INFO [score#3]        MeasureRhythm.java:1044 | Measure{#26} No timeOffset for HeadChordInter#4461{(0.880/0.880) staff:8 slot#5 dur:1/4}
+2026-05-04 10:49:49,414 INFO [score#3]          StackRhythm.java:224  | S8 MeasureStack#26 no correct rhythm
+2026-05-04 10:49:49,417 INFO [score#3]        MeasureRhythm.java:1044 | Measure{#31} No timeOffset for RestChordInter#8217{(0.520/0.520) staff:10 slot#6 dur:1/8}
+2026-05-04 10:49:49,417 INFO [score#3]   AbstractChordInter.java:627  | Measure{#31} No timeOffset for RestChordInter#8217{(0.520/0.520) staff:10 slot#6 dur:1/8}
+2026-05-04 10:49:49,417 INFO [score#3]          StackRhythm.java:224  | S10 MeasureStack#31 no correct rhythm
+2026-05-04 10:49:49,418 INFO [score#3]        MeasureRhythm.java:1044 | Measure{#32} No timeOffset for HeadChordInter#4482{(0.936/0.936) staff:10 slot#7 dur:1/4}
+2026-05-04 10:49:49,418 INFO [score#3]   AbstractChordInter.java:627  | Measure{#32} No timeOffset for HeadChordInter#4482{(0.936/0.936) staff:10 slot#7 dur:1/4}
+2026-05-04 10:49:49,419 INFO [score#3]          StackRhythm.java:224  | S10 MeasureStack#32 no correct rhythm
+2026-05-04 10:49:49,420 INFO [score#3]        MeasureRhythm.java:1044 | Measure{#33} No timeOffset for HeadChordInter#4489{(0.925/0.925) staff:10 slot#7 dur:1/4}
+2026-05-04 10:49:49,420 INFO [score#3]   AbstractChordInter.java:627  | Measure{#33} No timeOffset for HeadChordInter#4489{(0.925/0.925) staff:10 slot#7 dur:1/4}
+2026-05-04 10:49:49,420 INFO [score#3]          StackRhythm.java:224  | S10 MeasureStack#33 no correct rhythm
+2026-05-04 10:49:49,420 INFO [score#3]       StepMonitoring.java:98   | PAGE
+2026-05-04 10:49:49,422 INFO [score#3]       SheetReduction.java:154  | Gutter. Different glyphs 9/10 PedalInter#7629{(0.582/0.582) PEDAL_MARK} vs DynamicsInter#8006{(0.276/0.562) DYNAMICS_P}
+2026-05-04 10:49:49,423 INFO [score#3]        MeasureRhythm.java:1044 | Measure{#13} No timeOffset for HeadChordInter#4412{(0.940/0.940) staff:4 slot#5 dur:1/4}
+2026-05-04 10:49:49,423 INFO [score#3]   AbstractChordInter.java:627  | Measure{#13} No timeOffset for HeadChordInter#4412{(0.940/0.940) staff:4 slot#5 dur:1/4}
+2026-05-04 10:49:49,423 INFO [score#3]   AbstractChordInter.java:627  | Measure{#13} No timeOffset for HeadChordInter#4413{(0.926/0.926) staff:4 slot#6 dur:1/4}
+2026-05-04 10:49:49,423 INFO [score#3]          StackRhythm.java:224  | S4 MeasureStack#13 no correct rhythm
+2026-05-04 10:49:49,425 INFO [score#3]                Voice.java:257  | Measure{#16} Voice{#1 excess:1/8} too long
+2026-05-04 10:49:49,426 INFO [score#3]                 Book.java:2584 | Book{score} storing
+2026-05-04 10:49:49,523 INFO [score#3]                 Book.java:2565 | Stored /book.xml
+2026-05-04 10:49:49,619 INFO [score#3]           DataHolder.java:348  | Stored /sheet#3/BINARY.png
+2026-05-04 10:49:50,310 INFO [score#3]                Sheet.java:1583 | Stored /sheet#3/sheet#3.xml
+2026-05-04 10:49:50,311 INFO [score#3]                 Book.java:2525 | Book stored as /home/lexeler/piano/omr/score.omr
+2026-05-04 10:49:50,313 INFO [score#3]            SheetStub.java:1655 | Sheet#3 disposed
+2026-05-04 10:49:50,387 INFO [score#3]                 Book.java:2050 | End of Stub#3
+2026-05-04 10:49:50,388 INFO [score#4]       StepMonitoring.java:98   | LOAD
+2026-05-04 10:49:50,399 WARN [score#4]       PDTrueTypeFont.java:145  | Using fallback font LiberationSerif-Italic for TimesNewRomanPS-ItalicMT
+2026-05-04 10:49:50,464 INFO [score#4]            SheetStub.java:1278 | Loaded image #4 2480x3508 from /home/lexeler/piano/score.pdf
+2026-05-04 10:49:50,465 INFO [score#4]       StepMonitoring.java:98   | BINARY
+2026-05-04 10:49:51,222 INFO [score#4]       StepMonitoring.java:98   | SCALE
+2026-05-04 10:49:51,225 INFO [score#4]         ScaleBuilder.java:255  | Beam  guessed height: 13 -- mid of [6..20]
+2026-05-04 10:49:51,225 INFO [score#4]         ScaleBuilder.java:271  | Beam measured height:  7 -- 0.07 of [6..20] range at 106% of needed quorum
+2026-05-04 10:49:51,226 INFO [score#4]         ScaleBuilder.java:401  | Normalized black jitter: 9.52 %
+2026-05-04 10:49:51,226 INFO [score#4]            ScaleStep.java:65   | Scale{ interline(20,21,21) line(1,2,3) beam(7)}
+2026-05-04 10:49:51,226 INFO [score#4]       StepMonitoring.java:98   | GRID
+2026-05-04 10:49:51,380 INFO [score#4]       LinesRetriever.java:1500 | Global slope: 0.00000
+2026-05-04 10:49:51,392 INFO [score#4]    ClustersRetriever.java:326  | Retrieved raw line clusters: 10 of sizes [5] with interline(20,21,21)
+2026-05-04 10:49:51,511 INFO [score#4]            PeakGraph.java:310  | Systems: #1[1] #2[2] #3[3] #4[4] #5[5] #6[6] #7[7] #8[8] #9[9] #10[10]
+2026-05-04 10:49:51,847 INFO [score#4]        SystemManager.java:779  | 1 part along 10 systems
+2026-05-04 10:49:51,848 INFO [score#4]       StepMonitoring.java:98   | HEADERS
+2026-05-04 10:49:52,596 INFO [score#4]       StepMonitoring.java:98   | STEM_SEEDS
+2026-05-04 10:49:52,648 INFO [score#4]        StemSeedsStep.java:86   | stem(2 max:3)
+2026-05-04 10:49:52,660 INFO [score#4]       StepMonitoring.java:98   | BEAMS
+2026-05-04 10:49:54,881 INFO [score#4]       StepMonitoring.java:98   | LEDGERS
+2026-05-04 10:49:55,144 INFO [score#4]       StepMonitoring.java:98   | HEADS
+2026-05-04 10:50:00,517 INFO [score#4]        HeadSeedTally.java:235  | Scale information: HeadSeeds{NOTEHEAD_VOID[R:-0.5] NOTEHEAD_BLACK[L:-0.2,R:-0.4]}
+2026-05-04 10:50:00,517 INFO [score#4]       StepMonitoring.java:98   | STEMS
+2026-05-04 10:50:00,706 INFO [score#4]       StepMonitoring.java:98   | REDUCTION
+2026-05-04 10:50:00,724 INFO [score#4]        ReductionStep.java:105  | Stems free length median value: 73 pixels, 3.5 interlines
+2026-05-04 10:50:00,726 INFO [score#4]       StepMonitoring.java:98   | CUE_BEAMS
+2026-05-04 10:50:00,727 INFO [score#4]         CueBeamsStep.java:81   | Step CUE_BEAMS is skipped because small heads switch is off
+2026-05-04 10:50:00,727 INFO [score#4]       StepMonitoring.java:98   | TEXTS
+2026-05-04 10:50:00,816 WARN [score#4]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:00,816 INFO [score#4]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:00,817 INFO [score#4]       StepMonitoring.java:98   | MEASURES
+2026-05-04 10:50:00,819 INFO [score#4]                 Page.java:307  | 60 raw measures: [4 in system#1, 5 in system#2, 5 in system#3, 6 in system#4, 7 in system#5, 7 in system#6, 7 in system#7, 8 in system#8, 5 in system#9, 6 in system#10]
+2026-05-04 10:50:00,820 INFO [score#4]       StepMonitoring.java:98   | CHORDS
+2026-05-04 10:50:00,822 INFO [score#4]       StepMonitoring.java:98   | CURVES
+2026-05-04 10:50:01,517 INFO [score#4]         SlursBuilder.java:240  | Slurs: 16
+2026-05-04 10:50:01,525 INFO [score#4]      SegmentsBuilder.java:155  | Segments: 38
+2026-05-04 10:50:01,529 WARN [score#4]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:01,530 INFO [score#4]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:01,530 INFO [score#4]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=952,y=223,width=79,height=67]
+2026-05-04 10:50:01,534 WARN [score#4]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:01,534 INFO [score#4]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:01,534 INFO [score#4]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1877,y=223,width=79,height=67]
+2026-05-04 10:50:01,538 WARN [score#4]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:01,538 INFO [score#4]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:01,538 INFO [score#4]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=317,y=531,width=79,height=67]
+2026-05-04 10:50:01,543 WARN [score#4]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:01,543 INFO [score#4]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:01,543 INFO [score#4]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1905,y=531,width=79,height=67]
+2026-05-04 10:50:01,548 WARN [score#4]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:01,548 INFO [score#4]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:01,548 INFO [score#4]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=317,y=1123,width=79,height=68]
+2026-05-04 10:50:01,552 WARN [score#4]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:01,552 INFO [score#4]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:01,552 INFO [score#4]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=958,y=1928,width=49,height=67]
+2026-05-04 10:50:01,556 WARN [score#4]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:01,556 INFO [score#4]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:01,557 INFO [score#4]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=687,y=2530,width=50,height=67]
+2026-05-04 10:50:01,561 WARN [score#4]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:01,561 INFO [score#4]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:01,561 INFO [score#4]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1894,y=3127,width=49,height=66]
+2026-05-04 10:50:01,561 INFO [score#4]       StepMonitoring.java:98   | SYMBOLS
+2026-05-04 10:50:03,180 INFO [score#4]       StepMonitoring.java:98   | LINKS
+2026-05-04 10:50:03,181 INFO [score#4]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5712{(0.298) staff:1 QUINDICESIMA ALTA} at java.awt.Point[x=245,y=275]
+2026-05-04 10:50:03,196 INFO [score#4]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#6375{(0.144) staff:6 VENTIDUESIMA ALTA} at java.awt.Point[x=2097,y=2009]
+2026-05-04 10:50:03,207 INFO [score#4]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#6597{(0.127) staff:9 VENTIDUESIMA ALTA} at java.awt.Point[x=2146,y=2775]
+2026-05-04 10:50:03,207 INFO [score#4]             KeyInter.java:1322 | Key built KeyInter#6756{(0.973) staff:9 KEY_SHARP_3 pitch:-3.0 fifths:3}
+2026-05-04 10:50:03,214 INFO [score#4]       StepMonitoring.java:98   | RHYTHMS
+2026-05-04 10:50:03,214 INFO [score#4]           PageRhythm.java:199  | {Page#4.1} Time value reused from sheet#1
+2026-05-04 10:50:03,217 INFO [score#4]        MeasureRhythm.java:1044 | Measure{#1} No timeOffset for HeadChordInter#4258{(0.939/0.939) staff:1 slot#7 dur:1/4}
+2026-05-04 10:50:03,217 INFO [score#4]                Voice.java:257  | Measure{#1} Voice{#1 excess:1/8} too long
+2026-05-04 10:50:03,218 INFO [score#4]          StackRhythm.java:224  | S1 MeasureStack#1 no correct rhythm
+2026-05-04 10:50:03,221 INFO [score#4]                Voice.java:257  | Measure{#11} Voice{#1 excess:1/8} too long
+2026-05-04 10:50:03,221 INFO [score#4]          StackRhythm.java:224  | S3 MeasureStack#11 no correct rhythm
+2026-05-04 10:50:03,225 INFO [score#4]                Voice.java:257  | Measure{#23} Voice{#1 excess:1/8} too long
+2026-05-04 10:50:03,225 INFO [score#4]          StackRhythm.java:224  | S5 MeasureStack#23 no correct rhythm
+2026-05-04 10:50:03,235 INFO [score#4]       StepMonitoring.java:98   | PAGE
+2026-05-04 10:50:03,236 INFO [score#4]       SheetReduction.java:154  | Gutter. Different glyphs 3/4 DynamicsInter#5969{(0.738/0.889) DYNAMICS_P} vs DynamicsInter#6111{(0.729/0.873) DYNAMICS_P}
+2026-05-04 10:50:03,238 INFO [score#4]                Voice.java:257  | Measure{#1} Voice{#1 excess:1/8} too long
+2026-05-04 10:50:03,239 INFO [score#4]                Voice.java:257  | Measure{#23} Voice{#1 excess:1/8} too long
+2026-05-04 10:50:03,240 INFO [score#4]                 Book.java:2584 | Book{score} storing
+2026-05-04 10:50:03,324 INFO [score#4]                 Book.java:2565 | Stored /book.xml
+2026-05-04 10:50:03,400 INFO [score#4]           DataHolder.java:348  | Stored /sheet#4/BINARY.png
+2026-05-04 10:50:03,858 INFO [score#4]                Sheet.java:1583 | Stored /sheet#4/sheet#4.xml
+2026-05-04 10:50:03,858 INFO [score#4]                 Book.java:2525 | Book stored as /home/lexeler/piano/omr/score.omr
+2026-05-04 10:50:03,860 INFO [score#4]            SheetStub.java:1655 | Sheet#4 disposed
+2026-05-04 10:50:03,896 INFO [score#4]                 Book.java:2050 | End of Stub#4
+2026-05-04 10:50:03,897 INFO [score#5]       StepMonitoring.java:98   | LOAD
+2026-05-04 10:50:03,904 WARN [score#5]       PDTrueTypeFont.java:145  | Using fallback font LiberationSerif-Italic for TimesNewRomanPS-ItalicMT
+2026-05-04 10:50:03,937 INFO [score#5]            SheetStub.java:1278 | Loaded image #5 2480x3508 from /home/lexeler/piano/score.pdf
+2026-05-04 10:50:03,937 INFO [score#5]       StepMonitoring.java:98   | BINARY
+2026-05-04 10:50:04,433 INFO [score#5]       StepMonitoring.java:98   | SCALE
+2026-05-04 10:50:04,435 INFO [score#5]         ScaleBuilder.java:255  | Beam  guessed height: 13 -- mid of [6..20]
+2026-05-04 10:50:04,435 INFO [score#5]         ScaleBuilder.java:271  | Beam measured height: 14 -- 0.57 of [6..20] range at 169% of needed quorum
+2026-05-04 10:50:04,435 INFO [score#5]         ScaleBuilder.java:401  | Normalized black jitter: 14.29 %
+2026-05-04 10:50:04,435 INFO [score#5]            ScaleStep.java:65   | Scale{ interline(20,21,21) line(1,2,4) beam(14)}
+2026-05-04 10:50:04,435 INFO [score#5]       StepMonitoring.java:98   | GRID
+2026-05-04 10:50:04,538 INFO [score#5]       LinesRetriever.java:1500 | Global slope: 0.00000
+2026-05-04 10:50:04,549 INFO [score#5]    ClustersRetriever.java:326  | Retrieved raw line clusters: 9 of sizes [5] with interline(20,21,21)
+2026-05-04 10:50:04,626 INFO [score#5]            PeakGraph.java:310  | Systems: #1[1] #2[2] #3[3] #4[4] #5[5] #6[6] #7[7] #8[8] #9[9]
+2026-05-04 10:50:04,836 INFO [score#5]        SystemManager.java:779  | 1 part along 9 systems
+2026-05-04 10:50:04,837 INFO [score#5]       StepMonitoring.java:98   | HEADERS
+2026-05-04 10:50:05,024 INFO [score#5]           KeyBuilder.java:1038 | Staff#6 key slice#4 pitch adjusted from -0.1 to -2
+2026-05-04 10:50:05,112 INFO [score#5]       StepMonitoring.java:98   | STEM_SEEDS
+2026-05-04 10:50:05,155 INFO [score#5]        StemSeedsStep.java:86   | stem(2 max:3)
+2026-05-04 10:50:05,164 INFO [score#5]       StepMonitoring.java:98   | BEAMS
+2026-05-04 10:50:10,846 INFO [score#5]       StepMonitoring.java:98   | LEDGERS
+2026-05-04 10:50:11,029 INFO [score#5]       StepMonitoring.java:98   | HEADS
+2026-05-04 10:50:16,150 INFO [score#5]        HeadSeedTally.java:235  | Scale information: HeadSeeds{NOTEHEAD_BLACK[L:-0.3,R:-0.3]}
+2026-05-04 10:50:16,150 INFO [score#5]       StepMonitoring.java:98   | STEMS
+2026-05-04 10:50:16,229 INFO [score#5]           BeamLinker.java:1729 | Not linking shorter BeamInter#977{(0.405/0.619) BEAM}
+2026-05-04 10:50:16,270 INFO [score#5]       StepMonitoring.java:98   | REDUCTION
+2026-05-04 10:50:16,287 INFO [score#5]        ReductionStep.java:105  | Stems free length median value: 72 pixels, 3.4 interlines
+2026-05-04 10:50:16,288 INFO [score#5]       StepMonitoring.java:98   | CUE_BEAMS
+2026-05-04 10:50:16,288 INFO [score#5]         CueBeamsStep.java:81   | Step CUE_BEAMS is skipped because small heads switch is off
+2026-05-04 10:50:16,288 INFO [score#5]       StepMonitoring.java:98   | TEXTS
+2026-05-04 10:50:16,370 WARN [score#5]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:16,370 INFO [score#5]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:16,371 INFO [score#5]       StepMonitoring.java:98   | MEASURES
+2026-05-04 10:50:16,372 INFO [score#5]                 Page.java:307  | 43 raw measures: [7 in system#1, 4 in system#2, 2 in system#3, 5 in system#4, 5 in system#5, 5 in system#6, 5 in system#7, 5 in system#8, 5 in system#9]
+2026-05-04 10:50:16,372 INFO [score#5]       StepMonitoring.java:98   | CHORDS
+2026-05-04 10:50:16,374 INFO [score#5]       StepMonitoring.java:98   | CURVES
+2026-05-04 10:50:17,056 INFO [score#5]         SlursBuilder.java:240  | Slurs: 32
+2026-05-04 10:50:17,515 INFO [score#5]      SegmentsBuilder.java:155  | Segments: 42
+2026-05-04 10:50:17,528 WARN [score#5]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:17,528 INFO [score#5]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:17,528 INFO [score#5]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1104,y=760,width=50,height=67]
+2026-05-04 10:50:17,532 WARN [score#5]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:17,533 INFO [score#5]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:17,533 INFO [score#5]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1417,y=760,width=50,height=67]
+2026-05-04 10:50:17,537 WARN [score#5]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:17,537 INFO [score#5]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:17,537 INFO [score#5]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1908,y=760,width=49,height=67]
+2026-05-04 10:50:17,541 WARN [score#5]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:17,541 INFO [score#5]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:17,541 INFO [score#5]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1856,y=1074,width=50,height=67]
+2026-05-04 10:50:17,545 WARN [score#5]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:17,545 INFO [score#5]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:17,545 INFO [score#5]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=332,y=1844,width=49,height=67]
+2026-05-04 10:50:17,550 WARN [score#5]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:17,550 INFO [score#5]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:17,550 INFO [score#5]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1889,y=2186,width=50,height=67]
+2026-05-04 10:50:17,554 WARN [score#5]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:17,554 INFO [score#5]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:17,554 INFO [score#5]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1861,y=2502,width=79,height=67]
+2026-05-04 10:50:17,558 WARN [score#5]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:17,559 INFO [score#5]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:17,559 INFO [score#5]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=317,y=3106,width=79,height=67]
+2026-05-04 10:50:17,559 INFO [score#5]       StepMonitoring.java:98   | SYMBOLS
+2026-05-04 10:50:18,631 INFO [score#5]       StepMonitoring.java:98   | LINKS
+2026-05-04 10:50:18,634 INFO [score#5]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#4228{(0.392) staff:3 OTTAVA BASSA} at java.awt.Point[x=256,y=1570]
+2026-05-04 10:50:18,636 INFO [score#5]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#4384{(0.392) staff:4 OTTAVA ALTA} at java.awt.Point[x=256,y=1570]
+2026-05-04 10:50:18,636 INFO [score#5]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#4386{(0.231) staff:4 OTTAVA BASSA} at java.awt.Point[x=356,y=1879]
+2026-05-04 10:50:18,636 INFO [score#5]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#4418{(0.164) staff:4 OTTAVA ALTA} at java.awt.Point[x=1722,y=1313]
+2026-05-04 10:50:18,639 INFO [score#5]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#4431{(0.782) staff:5 OTTAVA BASSA} at java.awt.Point[x=256,y=2212]
+2026-05-04 10:50:18,639 INFO [score#5]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#4433{(0.231) staff:5 OTTAVA ALTA} at java.awt.Point[x=356,y=1879]
+2026-05-04 10:50:18,642 INFO [score#5]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#4473{(0.782) staff:6 OTTAVA ALTA} at java.awt.Point[x=256,y=2212]
+2026-05-04 10:50:18,645 INFO [score#5]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#4557{(0.754) staff:7 OTTAVA BASSA} at java.awt.Point[x=256,y=2865]
+2026-05-04 10:50:18,648 INFO [score#5]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#4649{(0.754) staff:8 OTTAVA ALTA} at java.awt.Point[x=256,y=2865]
+2026-05-04 10:50:18,652 INFO [score#5]       StepMonitoring.java:98   | RHYTHMS
+2026-05-04 10:50:18,652 INFO [score#5]           PageRhythm.java:199  | {Page#5.1} Time value reused from sheet#4
+2026-05-04 10:50:18,655 INFO [score#5]        MeasureRhythm.java:1044 | Measure{#13} No timeOffset for HeadChordInter#2795{(0.939/0.939) staff:3 slot#5 dur:1/8}
+2026-05-04 10:50:18,655 INFO [score#5]   AbstractChordInter.java:627  | Measure{#13} No timeOffset for HeadChordInter#2795{(0.939/0.939) staff:3 slot#5 dur:1/8}
+2026-05-04 10:50:18,656 INFO [score#5]          StackRhythm.java:224  | S3 MeasureStack#13 no correct rhythm
+2026-05-04 10:50:18,657 INFO [score#5]        MeasureRhythm.java:1044 | Measure{#19} No timeOffset for HeadChordInter#2813{(0.935/0.935) staff:5 slot#4 dur:1/4}
+2026-05-04 10:50:18,657 INFO [score#5]   AbstractChordInter.java:627  | Measure{#19} No timeOffset for HeadChordInter#2813{(0.935/0.935) staff:5 slot#4 dur:1/4}
+2026-05-04 10:50:18,658 INFO [score#5]          StackRhythm.java:224  | S5 MeasureStack#19 no correct rhythm
+2026-05-04 10:50:18,659 INFO [score#5]        MeasureRhythm.java:1044 | Measure{#21} No timeOffset for HeadChordInter#2823{(0.898/0.898) staff:5 slot#4 dur:1/4}
+2026-05-04 10:50:18,659 INFO [score#5]          StackRhythm.java:224  | S5 MeasureStack#21 no correct rhythm
+2026-05-04 10:50:18,659 INFO [score#5]        MeasureRhythm.java:1044 | Measure{#22} No timeOffset for HeadChordInter#2827{(0.905/0.905) staff:5 slot#4 dur:1/4}
+2026-05-04 10:50:18,660 INFO [score#5]          StackRhythm.java:224  | S5 MeasureStack#22 no correct rhythm
+2026-05-04 10:50:18,660 INFO [score#5]        MeasureRhythm.java:1044 | Measure{#23} No timeOffset for HeadChordInter#2831{(0.906/0.906) staff:5 slot#4 dur:1/4}
+2026-05-04 10:50:18,660 INFO [score#5]   AbstractChordInter.java:627  | Measure{#23} No timeOffset for HeadChordInter#2831{(0.906/0.906) staff:5 slot#4 dur:1/4}
+2026-05-04 10:50:18,660 INFO [score#5]          StackRhythm.java:224  | S5 MeasureStack#23 no correct rhythm
+2026-05-04 10:50:18,661 INFO [score#5]        MeasureRhythm.java:1044 | Measure{#25} No timeOffset for HeadChordInter#2838{(0.888/0.888) staff:6 slot#4 dur:1/4}
+2026-05-04 10:50:18,661 INFO [score#5]          StackRhythm.java:224  | S6 MeasureStack#25 no correct rhythm
+2026-05-04 10:50:18,663 INFO [score#5]        MeasureRhythm.java:1044 | Measure{#30} No timeOffset for HeadChordInter#2853{(0.927/0.927) staff:7 slot#6 dur:1/4}
+2026-05-04 10:50:18,663 INFO [score#5]          StackRhythm.java:224  | S7 MeasureStack#30 no correct rhythm
+2026-05-04 10:50:18,665 INFO [score#5]        MeasureRhythm.java:1044 | Measure{#38} No timeOffset for HeadChordInter#2878{(0.944/0.944) staff:8 slot#4 dur:1/4}
+2026-05-04 10:50:18,665 INFO [score#5]          StackRhythm.java:224  | S8 MeasureStack#38 no correct rhythm
+2026-05-04 10:50:18,666 INFO [score#5]        MeasureRhythm.java:1044 | Measure{#40} No timeOffset for HeadChordInter#2883{(0.950/0.950) slot#3 dur:1/4}
+2026-05-04 10:50:18,666 INFO [score#5]          StackRhythm.java:224  | S9 MeasureStack#40 no correct rhythm
+2026-05-04 10:50:18,667 INFO [score#5]       StepMonitoring.java:98   | PAGE
+2026-05-04 10:50:18,667 INFO [score#5]       SheetReduction.java:154  | Gutter. Different glyphs 3/4 WedgeInter#3457{(0.526/0.526) CRESCENDO} vs EndingInter#3484{(0.792/0.954) staff:4 ENDING_WRL}
+2026-05-04 10:50:18,668 INFO [score#5]       SheetReduction.java:154  | Gutter. Different glyphs 3/4 WedgeInter#3457{(0.526/0.526) CRESCENDO} vs EndingInter#3472{(0.792/0.927) staff:4 ENDING}
+2026-05-04 10:50:18,668 INFO [score#5]       SheetReduction.java:154  | Gutter. Different glyphs 3/4 WedgeInter#3457{(0.526/0.526) CRESCENDO} vs EndingInter#3487{(0.792/0.954) staff:4 ENDING_WRL}
+2026-05-04 10:50:18,668 INFO [score#5]       SheetReduction.java:154  | Gutter. Different glyphs 3/4 WedgeInter#3457{(0.526/0.526) CRESCENDO} vs EndingInter#3490{(0.792/0.955) staff:4 ENDING_WRL}
+2026-05-04 10:50:18,668 INFO [score#5]       SheetReduction.java:154  | Gutter. Different glyphs 3/4 WedgeInter#3457{(0.526/0.526) CRESCENDO} vs EndingInter#3493{(0.792/0.924) staff:4 ENDING}
+2026-05-04 10:50:18,668 INFO [score#5]       SheetReduction.java:154  | Gutter. Different glyphs 6/7 ArticulationInter#4546{(0.604/0.789) STACCATO} vs DynamicsInter#4632{ REMOVED(0.254/0.534) DYNAMICS_P}
+2026-05-04 10:50:18,670 INFO [score#5]                 Book.java:2584 | Book{score} storing
+2026-05-04 10:50:18,755 INFO [score#5]                 Book.java:2565 | Stored /book.xml
+2026-05-04 10:50:18,833 INFO [score#5]           DataHolder.java:348  | Stored /sheet#5/BINARY.png
+2026-05-04 10:50:19,328 INFO [score#5]                Sheet.java:1583 | Stored /sheet#5/sheet#5.xml
+2026-05-04 10:50:19,328 INFO [score#5]                 Book.java:2525 | Book stored as /home/lexeler/piano/omr/score.omr
+2026-05-04 10:50:19,331 INFO [score#5]            SheetStub.java:1655 | Sheet#5 disposed
+2026-05-04 10:50:19,368 INFO [score#5]                 Book.java:2050 | End of Stub#5
+2026-05-04 10:50:19,369 INFO [score#6]       StepMonitoring.java:98   | LOAD
+2026-05-04 10:50:19,378 WARN [score#6]       PDTrueTypeFont.java:145  | Using fallback font LiberationSerif-Italic for TimesNewRomanPS-ItalicMT
+2026-05-04 10:50:19,406 INFO [score#6]            SheetStub.java:1278 | Loaded image #6 2480x3508 from /home/lexeler/piano/score.pdf
+2026-05-04 10:50:19,407 INFO [score#6]       StepMonitoring.java:98   | BINARY
+2026-05-04 10:50:19,898 INFO [score#6]       StepMonitoring.java:98   | SCALE
+2026-05-04 10:50:19,900 INFO [score#6]         ScaleBuilder.java:255  | Beam  guessed height: 13 -- mid of [6..20]
+2026-05-04 10:50:19,903 INFO [score#6]         ScaleBuilder.java:271  | Beam measured height: 14 -- 0.57 of [6..20] range at 314% of needed quorum
+2026-05-04 10:50:19,903 INFO [score#6]         ScaleBuilder.java:401  | Normalized black jitter: 14.29 %
+2026-05-04 10:50:19,903 INFO [score#6]            ScaleStep.java:65   | Scale{ interline(20,21,21) line(1,2,4) beam(14)}
+2026-05-04 10:50:19,903 INFO [score#6]       StepMonitoring.java:98   | GRID
+2026-05-04 10:50:20,010 INFO [score#6]       LinesRetriever.java:1500 | Global slope: 0.00000
+2026-05-04 10:50:20,024 INFO [score#6]    ClustersRetriever.java:326  | Retrieved raw line clusters: 10 of sizes [5] with interline(20,21,21)
+2026-05-04 10:50:20,131 INFO [score#6]            PeakGraph.java:310  | Systems: #1[1] #2[2] #3[3] #4[4] #5[5] #6[6] #7[7] #8[8] #9[9] #10[10]
+2026-05-04 10:50:20,371 INFO [score#6]        SystemManager.java:779  | 1 part along 10 systems
+2026-05-04 10:50:20,371 INFO [score#6]       StepMonitoring.java:98   | HEADERS
+2026-05-04 10:50:20,825 INFO [score#6]       StepMonitoring.java:98   | STEM_SEEDS
+2026-05-04 10:50:20,866 INFO [score#6]        StemSeedsStep.java:86   | stem(2 max:3)
+2026-05-04 10:50:20,874 INFO [score#6]       StepMonitoring.java:98   | BEAMS
+2026-05-04 10:50:26,514 INFO [score#6]       StepMonitoring.java:98   | LEDGERS
+2026-05-04 10:50:26,727 INFO [score#6]       StepMonitoring.java:98   | HEADS
+2026-05-04 10:50:32,269 INFO [score#6]        HeadSeedTally.java:235  | Scale information: HeadSeeds{NOTEHEAD_BLACK[L:-0.3,R:-0.4]}
+2026-05-04 10:50:32,270 INFO [score#6]       StepMonitoring.java:98   | STEMS
+2026-05-04 10:50:32,423 INFO [score#6]       StepMonitoring.java:98   | REDUCTION
+2026-05-04 10:50:32,445 INFO [score#6]        ReductionStep.java:105  | Stems free length median value: 73 pixels, 3.5 interlines
+2026-05-04 10:50:32,447 INFO [score#6]       StepMonitoring.java:98   | CUE_BEAMS
+2026-05-04 10:50:32,448 INFO [score#6]         CueBeamsStep.java:81   | Step CUE_BEAMS is skipped because small heads switch is off
+2026-05-04 10:50:32,448 INFO [score#6]       StepMonitoring.java:98   | TEXTS
+2026-05-04 10:50:32,550 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:32,550 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:32,551 INFO [score#6]       StepMonitoring.java:98   | MEASURES
+2026-05-04 10:50:32,553 INFO [score#6]                 Page.java:307  | 54 raw measures: [4 in system#1, 7 in system#2, 6 in system#3, 7 in system#4, 7 in system#5, 4 in system#6, 3 in system#7, 5 in system#8, 5 in system#9, 6 in system#10]
+2026-05-04 10:50:32,554 INFO [score#6]       StepMonitoring.java:98   | CHORDS
+2026-05-04 10:50:32,556 INFO [score#6]       StepMonitoring.java:98   | CURVES
+2026-05-04 10:50:33,297 INFO [score#6]         SlursBuilder.java:240  | Slurs: 36
+2026-05-04 10:50:33,364 INFO [score#6]      SegmentsBuilder.java:155  | Segments: 69
+2026-05-04 10:50:33,377 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,377 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,377 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=317,y=225,width=79,height=67]
+2026-05-04 10:50:33,381 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,381 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,381 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=317,y=560,width=79,height=67]
+2026-05-04 10:50:33,385 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,385 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,385 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=623,y=891,width=79,height=67]
+2026-05-04 10:50:33,389 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,389 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,389 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1417,y=891,width=79,height=67]
+2026-05-04 10:50:33,393 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,393 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,393 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=715,y=1188,width=79,height=67]
+2026-05-04 10:50:33,397 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,397 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,397 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=317,y=1468,width=79,height=67]
+2026-05-04 10:50:33,401 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,401 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,401 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1957,y=1468,width=79,height=67]
+2026-05-04 10:50:33,405 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,405 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,405 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=985,y=1800,width=80,height=67]
+2026-05-04 10:50:33,409 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,409 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,409 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1331,y=1800,width=79,height=67]
+2026-05-04 10:50:33,413 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,413 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,413 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1798,y=1800,width=79,height=67]
+2026-05-04 10:50:33,417 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,417 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,417 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=317,y=2049,width=79,height=67]
+2026-05-04 10:50:33,435 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,435 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,435 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=939,y=2049,width=80,height=67]
+2026-05-04 10:50:33,440 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,440 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,440 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1634,y=2049,width=79,height=67]
+2026-05-04 10:50:33,445 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,445 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,445 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=697,y=2830,width=79,height=67]
+2026-05-04 10:50:33,450 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,450 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,450 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1064,y=3128,width=79,height=67]
+2026-05-04 10:50:33,454 WARN [score#6]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:33,454 INFO [score#6]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:33,454 INFO [score#6]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=2043,y=3128,width=79,height=67]
+2026-05-04 10:50:33,454 INFO [score#6]       StepMonitoring.java:98   | SYMBOLS
+2026-05-04 10:50:34,901 INFO [score#6]       StepMonitoring.java:98   | LINKS
+2026-05-04 10:50:34,902 INFO [score#6]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#4859{(0.744) staff:1 OTTAVA ALTA} at java.awt.Point[x=256,y=275]
+2026-05-04 10:50:34,905 INFO [score#6]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5027{(0.150) staff:2 OTTAVA ALTA} at java.awt.Point[x=1726,y=475]
+2026-05-04 10:50:34,912 INFO [score#6]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5141{(0.782) staff:4 OTTAVA BASSA} at java.awt.Point[x=256,y=1517]
+2026-05-04 10:50:34,912 INFO [score#6]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5207{(0.217) staff:4 OTTAVA BASSA} at java.awt.Point[x=2010,y=1503]
+2026-05-04 10:50:34,917 INFO [score#6]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5224{(0.782) staff:5 OTTAVA ALTA} at java.awt.Point[x=256,y=1517]
+2026-05-04 10:50:34,917 INFO [score#6]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5232{(0.121) staff:5 VENTIDUESIMA ALTA} at java.awt.Point[x=648,y=1435]
+2026-05-04 10:50:34,917 INFO [score#6]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5298{(0.442) staff:5 OTTAVA BASSA} at java.awt.Point[x=1384,y=1835]
+2026-05-04 10:50:34,920 INFO [score#6]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5398{(0.442) staff:6 OTTAVA ALTA} at java.awt.Point[x=1384,y=1835]
+2026-05-04 10:50:34,920 INFO [score#6]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5405{(0.223) staff:6 VENTIDUESIMA ALTA} at java.awt.Point[x=1794,y=1738]
+2026-05-04 10:50:34,921 INFO [score#6]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5414{(0.152) staff:7 QUINDICESIMA BASSA} at java.awt.Point[x=245,y=2468]
+2026-05-04 10:50:34,922 INFO [score#6]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5445{(0.152) staff:8 QUINDICESIMA ALTA} at java.awt.Point[x=245,y=2468]
+2026-05-04 10:50:34,922 INFO [score#6]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5450{(0.152) staff:8 QUINDICESIMA BASSA} at java.awt.Point[x=245,y=2862]
+2026-05-04 10:50:34,927 INFO [score#6]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5578{(0.152) staff:9 QUINDICESIMA ALTA} at java.awt.Point[x=245,y=2862]
+2026-05-04 10:50:34,928 INFO [score#6]             KeyInter.java:1322 | Key built KeyInter#5779{(0.138) staff:9 KEY_SHARP_1 pitch:-3.5 fifths:1}
+2026-05-04 10:50:34,928 INFO [score#6]             KeyInter.java:1322 | Key built KeyInter#5781{(0.138) staff:9 KEY_SHARP_1 pitch:-3.5 fifths:1}
+2026-05-04 10:50:34,928 INFO [score#6]             KeyInter.java:1322 | Key built KeyInter#5783{(0.138) staff:9 KEY_SHARP_1 pitch:-3.5 fifths:1}
+2026-05-04 10:50:34,933 INFO [score#6]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5755{(0.143) staff:10 VENTIDUESIMA ALTA} at java.awt.Point[x=1431,y=3082]
+2026-05-04 10:50:34,935 INFO [score#6]       StepMonitoring.java:98   | RHYTHMS
+2026-05-04 10:50:34,936 INFO [score#6]           PageRhythm.java:199  | {Page#6.1} Time value reused from sheet#5
+2026-05-04 10:50:34,940 INFO [score#6]        MeasureRhythm.java:1044 | Measure{#4} No timeOffset for RestChordInter#4966{(0.525/0.525) staff:1 slot#5 dur:1/8}
+2026-05-04 10:50:34,940 INFO [score#6]          StackRhythm.java:224  | S1 MeasureStack#4 no correct rhythm
+2026-05-04 10:50:34,943 INFO [score#6]        MeasureRhythm.java:1044 | Measure{#18} No timeOffset for HeadChordInter#3212{(0.944/0.944) staff:4 slot#5 dur:1/8}
+2026-05-04 10:50:34,944 INFO [score#6]          StackRhythm.java:224  | S4 MeasureStack#18 no correct rhythm
+2026-05-04 10:50:34,946 INFO [score#6]                Voice.java:257  | Measure{#25} Voice{#1 excess:1/8} too long
+2026-05-04 10:50:34,946 INFO [score#6]          StackRhythm.java:224  | S5 MeasureStack#25 no correct rhythm
+2026-05-04 10:50:34,950 INFO [score#6]        MeasureRhythm.java:1044 | Measure{#46} No timeOffset for HeadChordInter#3263{(0.913/0.913) staff:9 slot#4 dur:1/4}
+2026-05-04 10:50:34,950 INFO [score#6]   AbstractChordInter.java:627  | Measure{#46} No timeOffset for HeadChordInter#3263{(0.913/0.913) staff:9 slot#4 dur:1/4}
+2026-05-04 10:50:34,950 INFO [score#6]          StackRhythm.java:224  | S9 MeasureStack#46 no correct rhythm
+2026-05-04 10:50:34,951 INFO [score#6]        MeasureRhythm.java:1044 | Measure{#47} No timeOffset for HeadChordInter#3268{(0.944/0.944) staff:9 slot#4 dur:1/8}
+2026-05-04 10:50:34,951 INFO [score#6]          StackRhythm.java:224  | S9 MeasureStack#47 no correct rhythm
+2026-05-04 10:50:34,951 INFO [score#6]        MeasureRhythm.java:1044 | Measure{#48} No timeOffset for HeadChordInter#3273{(0.912/0.912) staff:9 slot#4 dur:1/4}
+2026-05-04 10:50:34,952 INFO [score#6]          StackRhythm.java:224  | S9 MeasureStack#48 no correct rhythm
+2026-05-04 10:50:34,952 INFO [score#6]        MeasureRhythm.java:1044 | Measure{#49} No timeOffset for HeadChordInter#3277{(0.914/0.914) staff:10 slot#4 dur:1/4}
+2026-05-04 10:50:34,952 INFO [score#6]          StackRhythm.java:224  | S10 MeasureStack#49 no correct rhythm
+2026-05-04 10:50:34,953 INFO [score#6]       StepMonitoring.java:98   | PAGE
+2026-05-04 10:50:34,954 INFO [score#6]       SheetReduction.java:154  | Gutter. Different glyphs 1/2 WedgeInter#4127{(0.518/0.518) CRESCENDO} vs EndingInter#4143{(0.773/0.922) staff:2 ENDING_WRL}
+2026-05-04 10:50:34,954 INFO [score#6]       SheetReduction.java:154  | Gutter. Different glyphs 1/2 WedgeInter#4127{(0.518/0.518) CRESCENDO} vs EndingInter#4155{(0.780/0.923) staff:2 ENDING_WRL}
+2026-05-04 10:50:34,954 INFO [score#6]       SheetReduction.java:154  | Gutter. Different glyphs 1/2 WedgeInter#4127{(0.518/0.518) CRESCENDO} vs EndingInter#4158{(0.780/0.914) staff:2 ENDING}
+2026-05-04 10:50:34,956 INFO [score#6]        MeasureRhythm.java:1044 | Measure{#48} No timeOffset for HeadChordInter#3273{(0.912/0.912) staff:9 slot#4 dur:1/4}
+2026-05-04 10:50:34,956 INFO [score#6]          StackRhythm.java:224  | S9 MeasureStack#48 no correct rhythm
+2026-05-04 10:50:34,958 INFO [score#6]                Voice.java:257  | Measure{#25} Voice{#1 excess:1/8} too long
+2026-05-04 10:50:34,959 INFO [score#6]                 Book.java:2584 | Book{score} storing
+2026-05-04 10:50:35,046 INFO [score#6]                 Book.java:2565 | Stored /book.xml
+2026-05-04 10:50:35,125 INFO [score#6]           DataHolder.java:348  | Stored /sheet#6/BINARY.png
+2026-05-04 10:50:35,643 INFO [score#6]                Sheet.java:1583 | Stored /sheet#6/sheet#6.xml
+2026-05-04 10:50:35,643 INFO [score#6]                 Book.java:2525 | Book stored as /home/lexeler/piano/omr/score.omr
+2026-05-04 10:50:35,645 INFO [score#6]            SheetStub.java:1655 | Sheet#6 disposed
+2026-05-04 10:50:35,680 INFO [score#6]                 Book.java:2050 | End of Stub#6
+2026-05-04 10:50:35,681 INFO [score#7]       StepMonitoring.java:98   | LOAD
+2026-05-04 10:50:35,687 WARN [score#7]       PDTrueTypeFont.java:145  | Using fallback font LiberationSerif-Italic for TimesNewRomanPS-ItalicMT
+2026-05-04 10:50:35,717 INFO [score#7]            SheetStub.java:1278 | Loaded image #7 2480x3508 from /home/lexeler/piano/score.pdf
+2026-05-04 10:50:35,718 INFO [score#7]       StepMonitoring.java:98   | BINARY
+2026-05-04 10:50:36,216 INFO [score#7]       StepMonitoring.java:98   | SCALE
+2026-05-04 10:50:36,218 INFO [score#7]         ScaleBuilder.java:255  | Beam  guessed height: 13 -- mid of [6..20]
+2026-05-04 10:50:36,218 INFO [score#7]         ScaleBuilder.java:271  | Beam measured height:  7 -- 0.07 of [6..20] range at 103% of needed quorum
+2026-05-04 10:50:36,218 INFO [score#7]         ScaleBuilder.java:401  | Normalized black jitter: 9.52 %
+2026-05-04 10:50:36,218 INFO [score#7]            ScaleStep.java:65   | Scale{ interline(20,21,21) line(1,2,3) beam(7)}
+2026-05-04 10:50:36,218 INFO [score#7]       StepMonitoring.java:98   | GRID
+2026-05-04 10:50:36,312 INFO [score#7]       LinesRetriever.java:1500 | Global slope: 0.00000
+2026-05-04 10:50:36,321 INFO [score#7]    ClustersRetriever.java:326  | Retrieved raw line clusters: 11 of sizes [5] with interline(20,21,21)
+2026-05-04 10:50:36,420 INFO [score#7]            PeakGraph.java:310  | Systems: #1[1] #2[2] #3[3] #4[4] #5[5] #6[6] #7[7] #8[8] #9[9] #10[10] #11[11]
+2026-05-04 10:50:36,646 INFO [score#7]        SystemManager.java:779  | 1 part along 11 systems
+2026-05-04 10:50:36,647 INFO [score#7]       StepMonitoring.java:98   | HEADERS
+2026-05-04 10:50:37,281 INFO [score#7]       StepMonitoring.java:98   | STEM_SEEDS
+2026-05-04 10:50:37,315 INFO [score#7]        StemSeedsStep.java:86   | stem(2 max:3)
+2026-05-04 10:50:37,322 INFO [score#7]       StepMonitoring.java:98   | BEAMS
+2026-05-04 10:50:39,190 INFO [score#7]       StepMonitoring.java:98   | LEDGERS
+2026-05-04 10:50:39,402 INFO [score#7]       StepMonitoring.java:98   | HEADS
+2026-05-04 10:50:45,337 INFO [score#7]        HeadSeedTally.java:235  | Scale information: HeadSeeds{NOTEHEAD_VOID[R:-0.5] NOTEHEAD_BLACK[L:-0.3,R:-0.4]}
+2026-05-04 10:50:45,337 INFO [score#7]       StepMonitoring.java:98   | STEMS
+2026-05-04 10:50:45,489 INFO [score#7]       StepMonitoring.java:98   | REDUCTION
+2026-05-04 10:50:45,505 INFO [score#7]        ReductionStep.java:105  | Stems free length median value: 72 pixels, 3.4 interlines
+2026-05-04 10:50:45,507 INFO [score#7]       StepMonitoring.java:98   | CUE_BEAMS
+2026-05-04 10:50:45,507 INFO [score#7]         CueBeamsStep.java:81   | Step CUE_BEAMS is skipped because small heads switch is off
+2026-05-04 10:50:45,508 INFO [score#7]       StepMonitoring.java:98   | TEXTS
+2026-05-04 10:50:45,612 WARN [score#7]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:45,612 INFO [score#7]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:45,614 INFO [score#7]       StepMonitoring.java:98   | MEASURES
+2026-05-04 10:50:45,616 INFO [score#7]                 Page.java:307  | 66 raw measures: [7 in system#1, 7 in system#2, 8 in system#3, 8 in system#4, 6 in system#5, 5 in system#6, 5 in system#7, 5 in system#8, 5 in system#9, 5 in system#10, 5 in system#11]
+2026-05-04 10:50:45,616 INFO [score#7]       StepMonitoring.java:98   | CHORDS
+2026-05-04 10:50:45,619 INFO [score#7]       StepMonitoring.java:98   | CURVES
+2026-05-04 10:50:46,248 INFO [score#7]         SlursBuilder.java:240  | Slurs: 20
+2026-05-04 10:50:46,255 INFO [score#7]      SegmentsBuilder.java:155  | Segments: 47
+2026-05-04 10:50:46,258 WARN [score#7]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:46,259 INFO [score#7]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:46,259 INFO [score#7]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=2004,y=228,width=79,height=67]
+2026-05-04 10:50:46,262 WARN [score#7]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:46,262 INFO [score#7]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:46,262 INFO [score#7]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1798,y=549,width=79,height=67]
+2026-05-04 10:50:46,265 WARN [score#7]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:46,265 INFO [score#7]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:46,265 INFO [score#7]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1729,y=828,width=79,height=67]
+2026-05-04 10:50:46,268 WARN [score#7]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:46,268 INFO [score#7]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:46,268 INFO [score#7]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=317,y=1404,width=79,height=67]
+2026-05-04 10:50:46,272 WARN [score#7]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:46,272 INFO [score#7]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:46,272 INFO [score#7]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=2013,y=1404,width=79,height=67]
+2026-05-04 10:50:46,275 WARN [score#7]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:46,275 INFO [score#7]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:46,275 INFO [score#7]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1597,y=1711,width=79,height=66]
+2026-05-04 10:50:46,279 WARN [score#7]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:46,279 INFO [score#7]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:46,279 INFO [score#7]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=1332,y=1995,width=79,height=67]
+2026-05-04 10:50:46,282 WARN [score#7]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:46,283 INFO [score#7]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:46,283 INFO [score#7]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=786,y=2576,width=80,height=67]
+2026-05-04 10:50:46,286 WARN [score#7]         TesseractOCR.java:335  | The collection of supported languages is empty
+2026-05-04 10:50:46,286 INFO [score#7]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2026-05-04 10:50:46,286 INFO [score#7]    RehearsalsBuilder.java:199  | No text found in rehearsal enclosure java.awt.Rectangle[x=765,y=2855,width=79,height=67]
+2026-05-04 10:50:46,287 INFO [score#7]       StepMonitoring.java:98   | SYMBOLS
+2026-05-04 10:50:47,550 INFO [score#7]       StepMonitoring.java:98   | LINKS
+2026-05-04 10:50:47,551 INFO [score#7]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5354{(0.392) staff:1 OTTAVA ALTA} at java.awt.Point[x=256,y=271]
+2026-05-04 10:50:47,551 INFO [score#7]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5359{(0.392) staff:1 OTTAVA BASSA} at java.awt.Point[x=256,y=567]
+2026-05-04 10:50:47,555 INFO [score#7]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5532{(0.392) staff:2 OTTAVA ALTA} at java.awt.Point[x=256,y=567]
+2026-05-04 10:50:47,556 INFO [score#7]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5560{(0.183) staff:2 VENTIDUESIMA BASSA} at java.awt.Point[x=790,y=782]
+2026-05-04 10:50:47,556 INFO [score#7]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5606{(0.430) staff:2 OTTAVA BASSA} at java.awt.Point[x=1782,y=863]
+2026-05-04 10:50:47,558 INFO [score#7]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#5633{(0.183) staff:3 VENTIDUESIMA ALTA} at java.awt.Point[x=790,y=782]
+2026-05-04 10:50:47,568 INFO [score#7]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#6116{(0.793) staff:9 OTTAVA BASSA} at java.awt.Point[x=279,y=2876]
+2026-05-04 10:50:47,570 INFO [score#7]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#6161{(0.793) staff:10 OTTAVA ALTA} at java.awt.Point[x=279,y=2876]
+2026-05-04 10:50:47,571 INFO [score#7]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#6175{(0.160) staff:10 OTTAVA ALTA} at java.awt.Point[x=1026,y=2824]
+2026-05-04 10:50:47,571 INFO [score#7]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#6200{(0.122) staff:10 OTTAVA BASSA} at java.awt.Point[x=1448,y=3154]
+2026-05-04 10:50:47,573 INFO [score#7]        SymbolsLinker.java:258  | No chord linked to OctaveShiftInter#6295{(0.122) staff:11 OTTAVA ALTA} at java.awt.Point[x=1448,y=3154]
+2026-05-04 10:50:47,575 INFO [score#7]       StepMonitoring.java:98   | RHYTHMS
+2026-05-04 10:50:47,575 INFO [score#7]           PageRhythm.java:199  | {Page#7.1} Time value reused from sheet#5
+2026-05-04 10:50:47,578 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#7} No timeOffset for RestChordInter#5530{(0.574/0.574) staff:1 slot#4 dur:1/8}
+2026-05-04 10:50:47,578 INFO [score#7]          StackRhythm.java:224  | S1 MeasureStack#7 no correct rhythm
+2026-05-04 10:50:47,578 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#8} No timeOffset for HeadChordInter#4103{(0.949/0.949) staff:2 slot#4 dur:1/4}
+2026-05-04 10:50:47,578 INFO [score#7]   AbstractChordInter.java:627  | Measure{#8} No timeOffset for HeadChordInter#4103{(0.949/0.949) staff:2 slot#4 dur:1/4}
+2026-05-04 10:50:47,579 INFO [score#7]          StackRhythm.java:224  | S2 MeasureStack#8 no correct rhythm
+2026-05-04 10:50:47,581 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#34} No timeOffset for RestChordInter#5863{(0.799/0.799) staff:5 slot#3 dur:1/4}
+2026-05-04 10:50:47,581 INFO [score#7]   AbstractChordInter.java:627  | Measure{#34} No timeOffset for RestChordInter#5863{(0.799/0.799) staff:5 slot#3 dur:1/4}
+2026-05-04 10:50:47,581 INFO [score#7]                Voice.java:257  | Measure{#34} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,581 INFO [score#7]          StackRhythm.java:224  | S5 MeasureStack#34 no correct rhythm
+2026-05-04 10:50:47,581 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#35} No timeOffset for HeadChordInter#4139{(0.911/0.911) staff:5 slot#4 dur:1/4}
+2026-05-04 10:50:47,582 INFO [score#7]          StackRhythm.java:224  | S5 MeasureStack#35 no correct rhythm
+2026-05-04 10:50:47,582 INFO [score#7]                Voice.java:257  | Measure{#36} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,582 INFO [score#7]          StackRhythm.java:224  | S5 MeasureStack#36 no correct rhythm
+2026-05-04 10:50:47,582 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#38} No timeOffset for HeadChordInter#4141{(0.937/0.937) staff:6 slot#3 dur:1/4}
+2026-05-04 10:50:47,582 INFO [score#7]          StackRhythm.java:224  | S6 MeasureStack#38 no correct rhythm
+2026-05-04 10:50:47,583 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#39} No timeOffset for HeadChordInter#4146{(0.934/0.934) staff:6 slot#5 dur:1/8}
+2026-05-04 10:50:47,583 INFO [score#7]   AbstractChordInter.java:627  | Measure{#39} No timeOffset for HeadChordInter#4146{(0.934/0.934) staff:6 slot#5 dur:1/8}
+2026-05-04 10:50:47,583 INFO [score#7]          StackRhythm.java:224  | S6 MeasureStack#39 no correct rhythm
+2026-05-04 10:50:47,583 INFO [score#7]                Voice.java:257  | Measure{#40} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,583 INFO [score#7]          StackRhythm.java:224  | S6 MeasureStack#40 no correct rhythm
+2026-05-04 10:50:47,583 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#42} No timeOffset for HeadChordInter#4150{(0.931/0.931) staff:7 slot#3 dur:1/4}
+2026-05-04 10:50:47,584 INFO [score#7]          StackRhythm.java:224  | S7 MeasureStack#42 no correct rhythm
+2026-05-04 10:50:47,584 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#43} No timeOffset for HeadChordInter#4155{(0.945/0.945) staff:7 slot#5 dur:1/8}
+2026-05-04 10:50:47,584 INFO [score#7]   AbstractChordInter.java:627  | Measure{#43} No timeOffset for HeadChordInter#4155{(0.945/0.945) staff:7 slot#5 dur:1/8}
+2026-05-04 10:50:47,584 INFO [score#7]          StackRhythm.java:224  | S7 MeasureStack#43 no correct rhythm
+2026-05-04 10:50:47,584 INFO [score#7]                Voice.java:257  | Measure{#44} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,584 INFO [score#7]          StackRhythm.java:224  | S7 MeasureStack#44 no correct rhythm
+2026-05-04 10:50:47,585 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#46} No timeOffset for HeadChordInter#4157{(0.917/0.917) staff:7 slot#3 dur:1/4}
+2026-05-04 10:50:47,585 INFO [score#7]          StackRhythm.java:224  | S7 MeasureStack#46 no correct rhythm
+2026-05-04 10:50:47,585 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#47} No timeOffset for HeadChordInter#4163{(0.911/0.911) staff:8 slot#5 dur:1/8}
+2026-05-04 10:50:47,585 INFO [score#7]          StackRhythm.java:224  | S8 MeasureStack#47 no correct rhythm
+2026-05-04 10:50:47,585 INFO [score#7]                Voice.java:257  | Measure{#48} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,585 INFO [score#7]          StackRhythm.java:224  | S8 MeasureStack#48 no correct rhythm
+2026-05-04 10:50:47,586 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#50} No timeOffset for HeadChordInter#4167{(0.919/0.919) staff:8 slot#3 dur:1/4}
+2026-05-04 10:50:47,586 INFO [score#7]          StackRhythm.java:224  | S8 MeasureStack#50 no correct rhythm
+2026-05-04 10:50:47,586 INFO [score#7]                Voice.java:257  | Measure{#51} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,586 INFO [score#7]          StackRhythm.java:224  | S8 MeasureStack#51 no correct rhythm
+2026-05-04 10:50:47,586 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#52} No timeOffset for HeadChordInter#4173{(0.934/0.934) slot#4 dur:1/4}
+2026-05-04 10:50:47,587 INFO [score#7]          StackRhythm.java:224  | S9 MeasureStack#52 no correct rhythm
+2026-05-04 10:50:47,587 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#53} No timeOffset for HeadChordInter#4175{(0.913/0.913) slot#2 dur:1/4}
+2026-05-04 10:50:47,587 INFO [score#7]          StackRhythm.java:224  | S9 MeasureStack#53 no correct rhythm
+2026-05-04 10:50:47,587 INFO [score#7]                Voice.java:257  | Measure{#54} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,587 INFO [score#7]          StackRhythm.java:224  | S9 MeasureStack#54 no correct rhythm
+2026-05-04 10:50:47,587 INFO [score#7]                Voice.java:257  | Measure{#55} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,587 INFO [score#7]          StackRhythm.java:224  | S9 MeasureStack#55 no correct rhythm
+2026-05-04 10:50:47,587 INFO [score#7]                Voice.java:257  | Measure{#56} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,587 INFO [score#7]          StackRhythm.java:224  | S9 MeasureStack#56 no correct rhythm
+2026-05-04 10:50:47,588 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#57} No timeOffset for HeadChordInter#4184{(0.942/0.942) staff:10 slot#3 dur:1/4}
+2026-05-04 10:50:47,588 INFO [score#7]          StackRhythm.java:224  | S10 MeasureStack#57 no correct rhythm
+2026-05-04 10:50:47,588 INFO [score#7]                Voice.java:257  | Measure{#58} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,588 INFO [score#7]          StackRhythm.java:224  | S10 MeasureStack#58 no correct rhythm
+2026-05-04 10:50:47,588 INFO [score#7]                Voice.java:257  | Measure{#59} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,588 INFO [score#7]          StackRhythm.java:224  | S10 MeasureStack#59 no correct rhythm
+2026-05-04 10:50:47,589 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#60} No timeOffset for HeadChordInter#4188{(0.938/0.938) staff:10 slot#4 dur:1/8}
+2026-05-04 10:50:47,589 INFO [score#7]                Voice.java:257  | Measure{#60} Voice{#1 excess:1/8} too long
+2026-05-04 10:50:47,589 INFO [score#7]          StackRhythm.java:224  | S10 MeasureStack#60 no correct rhythm
+2026-05-04 10:50:47,589 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#61} No timeOffset for HeadChordInter#4192{(0.935/0.935) staff:10 slot#4 dur:1/4}
+2026-05-04 10:50:47,589 INFO [score#7]          StackRhythm.java:224  | S10 MeasureStack#61 no correct rhythm
+2026-05-04 10:50:47,589 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#62} No timeOffset for HeadChordInter#4196{(0.938/0.938) staff:11 slot#2 dur:1/4}
+2026-05-04 10:50:47,589 INFO [score#7]          StackRhythm.java:224  | S11 MeasureStack#62 no correct rhythm
+2026-05-04 10:50:47,590 INFO [score#7]        MeasureRhythm.java:1044 | Measure{#63} No timeOffset for HeadChordInter#4201{(0.931/0.931) staff:11 slot#5 dur:1/8}
+2026-05-04 10:50:47,590 INFO [score#7]   AbstractChordInter.java:627  | Measure{#63} No timeOffset for HeadChordInter#4201{(0.931/0.931) staff:11 slot#5 dur:1/8}
+2026-05-04 10:50:47,590 INFO [score#7]          StackRhythm.java:224  | S11 MeasureStack#63 no correct rhythm
+2026-05-04 10:50:47,590 INFO [score#7]                Voice.java:257  | Measure{#64} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,590 INFO [score#7]          StackRhythm.java:224  | S11 MeasureStack#64 no correct rhythm
+2026-05-04 10:50:47,590 INFO [score#7]                Voice.java:257  | Measure{#65} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,591 INFO [score#7]          StackRhythm.java:224  | S11 MeasureStack#65 no correct rhythm
+2026-05-04 10:50:47,591 INFO [score#7]                Voice.java:257  | Measure{#66} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,591 INFO [score#7]          StackRhythm.java:224  | S11 MeasureStack#66 no correct rhythm
+2026-05-04 10:50:47,591 INFO [score#7]       StepMonitoring.java:98   | PAGE
+2026-05-04 10:50:47,592 INFO [score#7]       SheetReduction.java:154  | Gutter. Different glyphs 3/4 OrnamentInter#5642{(0.592/0.641) MORDENT} vs DynamicsInter#5699{(0.265/0.548) DYNAMICS_PP}
+2026-05-04 10:50:47,594 INFO [score#7]                Voice.java:257  | Measure{#34} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,594 INFO [score#7]                Voice.java:257  | Measure{#36} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,594 INFO [score#7]                Voice.java:257  | Measure{#40} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,594 INFO [score#7]                Voice.java:257  | Measure{#44} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,594 INFO [score#7]                Voice.java:257  | Measure{#48} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,594 INFO [score#7]                Voice.java:257  | Measure{#51} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,595 INFO [score#7]                Voice.java:257  | Measure{#54} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,595 INFO [score#7]                Voice.java:257  | Measure{#55} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,595 INFO [score#7]                Voice.java:257  | Measure{#56} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,595 INFO [score#7]                Voice.java:257  | Measure{#58} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,595 INFO [score#7]                Voice.java:257  | Measure{#59} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,595 INFO [score#7]                Voice.java:257  | Measure{#60} Voice{#1 excess:1/8} too long
+2026-05-04 10:50:47,595 INFO [score#7]                Voice.java:257  | Measure{#64} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,595 INFO [score#7]                Voice.java:257  | Measure{#65} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,595 INFO [score#7]                Voice.java:257  | Measure{#66} Voice{#1 excess:1/4} too long
+2026-05-04 10:50:47,595 INFO [score#7]                 Book.java:2584 | Book{score} storing
+2026-05-04 10:50:47,666 INFO [score#7]                 Book.java:2565 | Stored /book.xml
+2026-05-04 10:50:47,748 INFO [score#7]           DataHolder.java:348  | Stored /sheet#7/BINARY.png
+2026-05-04 10:50:48,188 INFO [score#7]                Sheet.java:1583 | Stored /sheet#7/sheet#7.xml
+2026-05-04 10:50:48,188 INFO [score#7]                 Book.java:2525 | Book stored as /home/lexeler/piano/omr/score.omr
+2026-05-04 10:50:48,191 INFO [score#7]            SheetStub.java:1655 | Sheet#7 disposed
+2026-05-04 10:50:48,227 INFO [score#7]                 Book.java:2050 | End of Stub#7
+2026-05-04 10:50:48,227 INFO [score]                 Book.java:2057 | End of Book{score}
+2026-05-04 10:50:48,764 INFO [score]            SheetStub.java:1000 | Loaded /sheet#1/sheet#1.xml
+2026-05-04 10:50:49,119 INFO [score]            SheetStub.java:1000 | Loaded /sheet#2/sheet#2.xml
+2026-05-04 10:50:49,409 INFO [score]            SheetStub.java:1000 | Loaded /sheet#3/sheet#3.xml
+2026-05-04 10:50:49,683 INFO [score]            SheetStub.java:1000 | Loaded /sheet#4/sheet#4.xml
+2026-05-04 10:50:49,958 INFO [score]            SheetStub.java:1000 | Loaded /sheet#5/sheet#5.xml
+2026-05-04 10:50:50,243 INFO [score]            SheetStub.java:1000 | Loaded /sheet#6/sheet#6.xml
+2026-05-04 10:50:50,538 INFO [score]            SheetStub.java:1000 | Loaded /sheet#7/sheet#7.xml
+2026-05-04 10:50:50,996 INFO [score]      PartwiseBuilder.java:2706 | Exporting sheet(s): [#1#2#3#4#5#6#7]
+2026-05-04 10:50:51,010 WARN [score]      PartwiseBuilder.java:2228 | Error visiting Measure{#46} in {Page#1.1}
+java.lang.NullPointerException: Cannot invoke "org.audiveris.omr.math.Rational.compareTo(org.audiveris.omr.math.Rational)" because "w1.timeOffset" is null
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.lambda$new$0(PartwiseBuilder.java:3718)
+	at java.base/java.util.TimSort.countRunAndMakeAscending(Unknown Source)
+	at java.base/java.util.TimSort.sort(Unknown Source)
+	at java.base/java.util.Arrays.sort(Unknown Source)
+	at java.base/java.util.ArrayList.sortRange(Unknown Source)
+	at java.base/java.util.ArrayList.sort(Unknown Source)
+	at java.base/java.util.Collections.sort(Unknown Source)
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.<init>(PartwiseBuilder.java:3717)
+	at org.audiveris.omr.score.PartwiseBuilder.processMeasure(PartwiseBuilder.java:2057)
+	at org.audiveris.omr.score.PartwiseBuilder.processPart(PartwiseBuilder.java:2677)
+	at org.audiveris.omr.score.PartwiseBuilder.processSystem(PartwiseBuilder.java:3222)
+	at org.audiveris.omr.score.PartwiseBuilder.processLogicalPart(PartwiseBuilder.java:1874)
+	at org.audiveris.omr.score.PartwiseBuilder.processStub(PartwiseBuilder.java:3173)
+	at org.audiveris.omr.score.PartwiseBuilder.processPartList(PartwiseBuilder.java:2709)
+	at org.audiveris.omr.score.PartwiseBuilder.processScore(PartwiseBuilder.java:2984)
+	at org.audiveris.omr.score.PartwiseBuilder.build(PartwiseBuilder.java:3542)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:122)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:163)
+	at org.audiveris.omr.sheet.Book.export(Book.java:630)
+	at org.audiveris.omr.CLI$ProcessingTask.processBook(CLI.java:927)
+	at org.audiveris.omr.CLI$CliTask.call(CLI.java:513)
+	at org.audiveris.omr.Main.runBatchTasks(Main.java:361)
+	at org.audiveris.omr.Main.main(Main.java:263)
+	at Audiveris.main(Audiveris.java:50)
+2026-05-04 10:50:51,032 WARN [score]      PartwiseBuilder.java:2228 | Error visiting Measure{#18} in {Page#2.1}
+java.lang.NullPointerException: Cannot invoke "org.audiveris.omr.math.Rational.compareTo(org.audiveris.omr.math.Rational)" because "w1.timeOffset" is null
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.lambda$new$0(PartwiseBuilder.java:3718)
+	at java.base/java.util.TimSort.countRunAndMakeAscending(Unknown Source)
+	at java.base/java.util.TimSort.sort(Unknown Source)
+	at java.base/java.util.Arrays.sort(Unknown Source)
+	at java.base/java.util.ArrayList.sortRange(Unknown Source)
+	at java.base/java.util.ArrayList.sort(Unknown Source)
+	at java.base/java.util.Collections.sort(Unknown Source)
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.<init>(PartwiseBuilder.java:3717)
+	at org.audiveris.omr.score.PartwiseBuilder.processMeasure(PartwiseBuilder.java:2057)
+	at org.audiveris.omr.score.PartwiseBuilder.processPart(PartwiseBuilder.java:2677)
+	at org.audiveris.omr.score.PartwiseBuilder.processSystem(PartwiseBuilder.java:3222)
+	at org.audiveris.omr.score.PartwiseBuilder.processLogicalPart(PartwiseBuilder.java:1874)
+	at org.audiveris.omr.score.PartwiseBuilder.processStub(PartwiseBuilder.java:3173)
+	at org.audiveris.omr.score.PartwiseBuilder.processPartList(PartwiseBuilder.java:2709)
+	at org.audiveris.omr.score.PartwiseBuilder.processScore(PartwiseBuilder.java:2984)
+	at org.audiveris.omr.score.PartwiseBuilder.build(PartwiseBuilder.java:3542)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:122)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:163)
+	at org.audiveris.omr.sheet.Book.export(Book.java:630)
+	at org.audiveris.omr.CLI$ProcessingTask.processBook(CLI.java:927)
+	at org.audiveris.omr.CLI$CliTask.call(CLI.java:513)
+	at org.audiveris.omr.Main.runBatchTasks(Main.java:361)
+	at org.audiveris.omr.Main.main(Main.java:263)
+	at Audiveris.main(Audiveris.java:50)
+2026-05-04 10:50:51,034 WARN [score]      PartwiseBuilder.java:2228 | Error visiting Measure{#21} in {Page#2.1}
+java.lang.NullPointerException: Cannot invoke "org.audiveris.omr.math.Rational.compareTo(org.audiveris.omr.math.Rational)" because "w1.timeOffset" is null
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.lambda$new$0(PartwiseBuilder.java:3718)
+	at java.base/java.util.TimSort.countRunAndMakeAscending(Unknown Source)
+	at java.base/java.util.TimSort.sort(Unknown Source)
+	at java.base/java.util.Arrays.sort(Unknown Source)
+	at java.base/java.util.ArrayList.sortRange(Unknown Source)
+	at java.base/java.util.ArrayList.sort(Unknown Source)
+	at java.base/java.util.Collections.sort(Unknown Source)
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.<init>(PartwiseBuilder.java:3717)
+	at org.audiveris.omr.score.PartwiseBuilder.processMeasure(PartwiseBuilder.java:2057)
+	at org.audiveris.omr.score.PartwiseBuilder.processPart(PartwiseBuilder.java:2677)
+	at org.audiveris.omr.score.PartwiseBuilder.processSystem(PartwiseBuilder.java:3222)
+	at org.audiveris.omr.score.PartwiseBuilder.processLogicalPart(PartwiseBuilder.java:1874)
+	at org.audiveris.omr.score.PartwiseBuilder.processStub(PartwiseBuilder.java:3173)
+	at org.audiveris.omr.score.PartwiseBuilder.processPartList(PartwiseBuilder.java:2709)
+	at org.audiveris.omr.score.PartwiseBuilder.processScore(PartwiseBuilder.java:2984)
+	at org.audiveris.omr.score.PartwiseBuilder.build(PartwiseBuilder.java:3542)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:122)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:163)
+	at org.audiveris.omr.sheet.Book.export(Book.java:630)
+	at org.audiveris.omr.CLI$ProcessingTask.processBook(CLI.java:927)
+	at org.audiveris.omr.CLI$CliTask.call(CLI.java:513)
+	at org.audiveris.omr.Main.runBatchTasks(Main.java:361)
+	at org.audiveris.omr.Main.main(Main.java:263)
+	at Audiveris.main(Audiveris.java:50)
+2026-05-04 10:50:51,036 WARN [score]      PartwiseBuilder.java:2228 | Error visiting Measure{#26} in {Page#2.1}
+java.lang.NullPointerException: Cannot invoke "org.audiveris.omr.math.Rational.compareTo(org.audiveris.omr.math.Rational)" because "w1.timeOffset" is null
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.lambda$new$0(PartwiseBuilder.java:3718)
+	at java.base/java.util.TimSort.countRunAndMakeAscending(Unknown Source)
+	at java.base/java.util.TimSort.sort(Unknown Source)
+	at java.base/java.util.Arrays.sort(Unknown Source)
+	at java.base/java.util.ArrayList.sortRange(Unknown Source)
+	at java.base/java.util.ArrayList.sort(Unknown Source)
+	at java.base/java.util.Collections.sort(Unknown Source)
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.<init>(PartwiseBuilder.java:3717)
+	at org.audiveris.omr.score.PartwiseBuilder.processMeasure(PartwiseBuilder.java:2057)
+	at org.audiveris.omr.score.PartwiseBuilder.processPart(PartwiseBuilder.java:2677)
+	at org.audiveris.omr.score.PartwiseBuilder.processSystem(PartwiseBuilder.java:3222)
+	at org.audiveris.omr.score.PartwiseBuilder.processLogicalPart(PartwiseBuilder.java:1874)
+	at org.audiveris.omr.score.PartwiseBuilder.processStub(PartwiseBuilder.java:3173)
+	at org.audiveris.omr.score.PartwiseBuilder.processPartList(PartwiseBuilder.java:2709)
+	at org.audiveris.omr.score.PartwiseBuilder.processScore(PartwiseBuilder.java:2984)
+	at org.audiveris.omr.score.PartwiseBuilder.build(PartwiseBuilder.java:3542)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:122)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:163)
+	at org.audiveris.omr.sheet.Book.export(Book.java:630)
+	at org.audiveris.omr.CLI$ProcessingTask.processBook(CLI.java:927)
+	at org.audiveris.omr.CLI$CliTask.call(CLI.java:513)
+	at org.audiveris.omr.Main.runBatchTasks(Main.java:361)
+	at org.audiveris.omr.Main.main(Main.java:263)
+	at Audiveris.main(Audiveris.java:50)
+2026-05-04 10:50:51,052 WARN [score]      PartwiseBuilder.java:2228 | Error visiting Measure{#31} in {Page#3.1}
+java.lang.NullPointerException: Cannot invoke "org.audiveris.omr.math.Rational.compareTo(org.audiveris.omr.math.Rational)" because "w1.timeOffset" is null
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.lambda$new$0(PartwiseBuilder.java:3718)
+	at java.base/java.util.TimSort.countRunAndMakeAscending(Unknown Source)
+	at java.base/java.util.TimSort.sort(Unknown Source)
+	at java.base/java.util.Arrays.sort(Unknown Source)
+	at java.base/java.util.ArrayList.sortRange(Unknown Source)
+	at java.base/java.util.ArrayList.sort(Unknown Source)
+	at java.base/java.util.Collections.sort(Unknown Source)
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.<init>(PartwiseBuilder.java:3717)
+	at org.audiveris.omr.score.PartwiseBuilder.processMeasure(PartwiseBuilder.java:2057)
+	at org.audiveris.omr.score.PartwiseBuilder.processPart(PartwiseBuilder.java:2677)
+	at org.audiveris.omr.score.PartwiseBuilder.processSystem(PartwiseBuilder.java:3222)
+	at org.audiveris.omr.score.PartwiseBuilder.processLogicalPart(PartwiseBuilder.java:1874)
+	at org.audiveris.omr.score.PartwiseBuilder.processStub(PartwiseBuilder.java:3173)
+	at org.audiveris.omr.score.PartwiseBuilder.processPartList(PartwiseBuilder.java:2709)
+	at org.audiveris.omr.score.PartwiseBuilder.processScore(PartwiseBuilder.java:2984)
+	at org.audiveris.omr.score.PartwiseBuilder.build(PartwiseBuilder.java:3542)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:122)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:163)
+	at org.audiveris.omr.sheet.Book.export(Book.java:630)
+	at org.audiveris.omr.CLI$ProcessingTask.processBook(CLI.java:927)
+	at org.audiveris.omr.CLI$CliTask.call(CLI.java:513)
+	at org.audiveris.omr.Main.runBatchTasks(Main.java:361)
+	at org.audiveris.omr.Main.main(Main.java:263)
+	at Audiveris.main(Audiveris.java:50)
+2026-05-04 10:50:51,055 WARN [score]      PartwiseBuilder.java:2228 | Error visiting Measure{#1} in {Page#4.1}
+java.lang.NullPointerException: Cannot invoke "org.audiveris.omr.math.Rational.compareTo(org.audiveris.omr.math.Rational)" because "w1.timeOffset" is null
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.lambda$new$0(PartwiseBuilder.java:3718)
+	at java.base/java.util.TimSort.countRunAndMakeAscending(Unknown Source)
+	at java.base/java.util.TimSort.sort(Unknown Source)
+	at java.base/java.util.Arrays.sort(Unknown Source)
+	at java.base/java.util.ArrayList.sortRange(Unknown Source)
+	at java.base/java.util.ArrayList.sort(Unknown Source)
+	at java.base/java.util.Collections.sort(Unknown Source)
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.<init>(PartwiseBuilder.java:3717)
+	at org.audiveris.omr.score.PartwiseBuilder.processMeasure(PartwiseBuilder.java:2057)
+	at org.audiveris.omr.score.PartwiseBuilder.processPart(PartwiseBuilder.java:2677)
+	at org.audiveris.omr.score.PartwiseBuilder.processSystem(PartwiseBuilder.java:3222)
+	at org.audiveris.omr.score.PartwiseBuilder.processLogicalPart(PartwiseBuilder.java:1874)
+	at org.audiveris.omr.score.PartwiseBuilder.processStub(PartwiseBuilder.java:3173)
+	at org.audiveris.omr.score.PartwiseBuilder.processPartList(PartwiseBuilder.java:2709)
+	at org.audiveris.omr.score.PartwiseBuilder.processScore(PartwiseBuilder.java:2984)
+	at org.audiveris.omr.score.PartwiseBuilder.build(PartwiseBuilder.java:3542)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:122)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:163)
+	at org.audiveris.omr.sheet.Book.export(Book.java:630)
+	at org.audiveris.omr.CLI$ProcessingTask.processBook(CLI.java:927)
+	at org.audiveris.omr.CLI$CliTask.call(CLI.java:513)
+	at org.audiveris.omr.Main.runBatchTasks(Main.java:361)
+	at org.audiveris.omr.Main.main(Main.java:263)
+	at Audiveris.main(Audiveris.java:50)
+2026-05-04 10:50:51,071 WARN [score]      PartwiseBuilder.java:983  | Measure{#17} Multirest with no measure count, using default value 1
+2026-05-04 10:50:51,071 WARN [score]      PartwiseBuilder.java:2228 | Error visiting Measure{#27} in {Page#5.1}
+java.lang.NullPointerException: Cannot read field "den" because "that" is null
+	at org.audiveris.omr.math.Rational.compareTo(Rational.java:160)
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.lambda$new$0(PartwiseBuilder.java:3718)
+	at java.base/java.util.TimSort.countRunAndMakeAscending(Unknown Source)
+	at java.base/java.util.TimSort.sort(Unknown Source)
+	at java.base/java.util.Arrays.sort(Unknown Source)
+	at java.base/java.util.ArrayList.sortRange(Unknown Source)
+	at java.base/java.util.ArrayList.sort(Unknown Source)
+	at java.base/java.util.Collections.sort(Unknown Source)
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.<init>(PartwiseBuilder.java:3717)
+	at org.audiveris.omr.score.PartwiseBuilder.processMeasure(PartwiseBuilder.java:2057)
+	at org.audiveris.omr.score.PartwiseBuilder.processPart(PartwiseBuilder.java:2677)
+	at org.audiveris.omr.score.PartwiseBuilder.processSystem(PartwiseBuilder.java:3222)
+	at org.audiveris.omr.score.PartwiseBuilder.processLogicalPart(PartwiseBuilder.java:1874)
+	at org.audiveris.omr.score.PartwiseBuilder.processStub(PartwiseBuilder.java:3173)
+	at org.audiveris.omr.score.PartwiseBuilder.processPartList(PartwiseBuilder.java:2709)
+	at org.audiveris.omr.score.PartwiseBuilder.processScore(PartwiseBuilder.java:2984)
+	at org.audiveris.omr.score.PartwiseBuilder.build(PartwiseBuilder.java:3542)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:122)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:163)
+	at org.audiveris.omr.sheet.Book.export(Book.java:630)
+	at org.audiveris.omr.CLI$ProcessingTask.processBook(CLI.java:927)
+	at org.audiveris.omr.CLI$CliTask.call(CLI.java:513)
+	at org.audiveris.omr.Main.runBatchTasks(Main.java:361)
+	at org.audiveris.omr.Main.main(Main.java:263)
+	at Audiveris.main(Audiveris.java:50)
+2026-05-04 10:50:51,082 WARN [score]      PartwiseBuilder.java:2228 | Error visiting Measure{#5} in {Page#6.1}
+java.lang.NullPointerException: Cannot read field "den" because "that" is null
+	at org.audiveris.omr.math.Rational.compareTo(Rational.java:160)
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.lambda$new$0(PartwiseBuilder.java:3718)
+	at java.base/java.util.TimSort.countRunAndMakeAscending(Unknown Source)
+	at java.base/java.util.TimSort.sort(Unknown Source)
+	at java.base/java.util.Arrays.sort(Unknown Source)
+	at java.base/java.util.ArrayList.sortRange(Unknown Source)
+	at java.base/java.util.ArrayList.sort(Unknown Source)
+	at java.base/java.util.Collections.sort(Unknown Source)
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.<init>(PartwiseBuilder.java:3717)
+	at org.audiveris.omr.score.PartwiseBuilder.processMeasure(PartwiseBuilder.java:2057)
+	at org.audiveris.omr.score.PartwiseBuilder.processPart(PartwiseBuilder.java:2677)
+	at org.audiveris.omr.score.PartwiseBuilder.processSystem(PartwiseBuilder.java:3222)
+	at org.audiveris.omr.score.PartwiseBuilder.processLogicalPart(PartwiseBuilder.java:1874)
+	at org.audiveris.omr.score.PartwiseBuilder.processStub(PartwiseBuilder.java:3173)
+	at org.audiveris.omr.score.PartwiseBuilder.processPartList(PartwiseBuilder.java:2709)
+	at org.audiveris.omr.score.PartwiseBuilder.processScore(PartwiseBuilder.java:2984)
+	at org.audiveris.omr.score.PartwiseBuilder.build(PartwiseBuilder.java:3542)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:122)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:163)
+	at org.audiveris.omr.sheet.Book.export(Book.java:630)
+	at org.audiveris.omr.CLI$ProcessingTask.processBook(CLI.java:927)
+	at org.audiveris.omr.CLI$CliTask.call(CLI.java:513)
+	at org.audiveris.omr.Main.runBatchTasks(Main.java:361)
+	at org.audiveris.omr.Main.main(Main.java:263)
+	at Audiveris.main(Audiveris.java:50)
+2026-05-04 10:50:51,085 WARN [score]      PartwiseBuilder.java:983  | Measure{#16} Multirest with no measure count, using default value 1
+2026-05-04 10:50:51,092 WARN [score]      PartwiseBuilder.java:2228 | Error visiting Measure{#88} in {Page#6.1}
+java.lang.NullPointerException: Cannot invoke "org.audiveris.omr.math.Rational.compareTo(org.audiveris.omr.math.Rational)" because "w1.timeOffset" is null
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.lambda$new$0(PartwiseBuilder.java:3718)
+	at java.base/java.util.TimSort.countRunAndMakeAscending(Unknown Source)
+	at java.base/java.util.TimSort.sort(Unknown Source)
+	at java.base/java.util.Arrays.sort(Unknown Source)
+	at java.base/java.util.ArrayList.sortRange(Unknown Source)
+	at java.base/java.util.ArrayList.sort(Unknown Source)
+	at java.base/java.util.Collections.sort(Unknown Source)
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.<init>(PartwiseBuilder.java:3717)
+	at org.audiveris.omr.score.PartwiseBuilder.processMeasure(PartwiseBuilder.java:2057)
+	at org.audiveris.omr.score.PartwiseBuilder.processPart(PartwiseBuilder.java:2677)
+	at org.audiveris.omr.score.PartwiseBuilder.processSystem(PartwiseBuilder.java:3222)
+	at org.audiveris.omr.score.PartwiseBuilder.processLogicalPart(PartwiseBuilder.java:1874)
+	at org.audiveris.omr.score.PartwiseBuilder.processStub(PartwiseBuilder.java:3173)
+	at org.audiveris.omr.score.PartwiseBuilder.processPartList(PartwiseBuilder.java:2709)
+	at org.audiveris.omr.score.PartwiseBuilder.processScore(PartwiseBuilder.java:2984)
+	at org.audiveris.omr.score.PartwiseBuilder.build(PartwiseBuilder.java:3542)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:122)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:163)
+	at org.audiveris.omr.sheet.Book.export(Book.java:630)
+	at org.audiveris.omr.CLI$ProcessingTask.processBook(CLI.java:927)
+	at org.audiveris.omr.CLI$CliTask.call(CLI.java:513)
+	at org.audiveris.omr.Main.runBatchTasks(Main.java:361)
+	at org.audiveris.omr.Main.main(Main.java:263)
+	at Audiveris.main(Audiveris.java:50)
+2026-05-04 10:50:51,106 WARN [score]      PartwiseBuilder.java:2228 | Error visiting Measure{#62} in {Page#7.1}
+java.lang.NullPointerException: Cannot invoke "org.audiveris.omr.math.Rational.compareTo(org.audiveris.omr.math.Rational)" because "event.timeOffset" is null
+	at org.audiveris.omr.score.PartwiseBuilder$WedgeIterators.push(PartwiseBuilder.java:3743)
+	at org.audiveris.omr.score.PartwiseBuilder.processMeasure(PartwiseBuilder.java:2067)
+	at org.audiveris.omr.score.PartwiseBuilder.processPart(PartwiseBuilder.java:2677)
+	at org.audiveris.omr.score.PartwiseBuilder.processSystem(PartwiseBuilder.java:3222)
+	at org.audiveris.omr.score.PartwiseBuilder.processLogicalPart(PartwiseBuilder.java:1874)
+	at org.audiveris.omr.score.PartwiseBuilder.processStub(PartwiseBuilder.java:3173)
+	at org.audiveris.omr.score.PartwiseBuilder.processPartList(PartwiseBuilder.java:2709)
+	at org.audiveris.omr.score.PartwiseBuilder.processScore(PartwiseBuilder.java:2984)
+	at org.audiveris.omr.score.PartwiseBuilder.build(PartwiseBuilder.java:3542)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:122)
+	at org.audiveris.omr.score.ScoreExporter.export(ScoreExporter.java:163)
+	at org.audiveris.omr.sheet.Book.export(Book.java:630)
+	at org.audiveris.omr.CLI$ProcessingTask.processBook(CLI.java:927)
+	at org.audiveris.omr.CLI$CliTask.call(CLI.java:513)
+	at org.audiveris.omr.Main.runBatchTasks(Main.java:361)
+	at org.audiveris.omr.Main.main(Main.java:263)
+	at Audiveris.main(Audiveris.java:50)
+2026-05-04 10:50:51,271 INFO [score]        ScoreExporter.java:164  | Score score exported to /home/lexeler/piano/omr/score.mxl
+2026-05-04 10:50:51,359 INFO [score]                Score.java:181  | Closing {Score 1}
